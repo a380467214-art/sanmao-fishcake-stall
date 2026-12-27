@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="三猫鱼饼摊深夜夜市暖橙小摊插画 — Sanmao's Fishcake Stall late-night warm orange street stall illustration">
+  <defs>
+    <linearGradient id="sky-night" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#191321"/>
+      <stop offset="52%" stop-color="#2D1B22"/>
+      <stop offset="100%" stop-color="#4A2417"/>
+    </linearGradient>
+    <radialGradient id="stall-aura" cx="50%" cy="56%" r="50%">
+      <stop offset="0%" stop-color="#FFB74D" stop-opacity="0.65"/>
+      <stop offset="48%" stop-color="#FF7824" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FF7824" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wood-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6B371C"/>
+      <stop offset="100%" stop-color="#3E1D0E"/>
+    </linearGradient>
+    <linearGradient id="wood-counter" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BA6B34"/>
+      <stop offset="22%" stop-color="#9A5121"/>
+      <stop offset="100%" stop-color="#5C2D12"/>
+    </linearGradient>
+    <linearGradient id="lantern-glow" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="48%" stop-color="#FF8C2B"/>
+      <stop offset="100%" stop-color="#D94A12"/>
+    </linearGradient>
+    <linearGradient id="banana-h" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFF275"/>
+      <stop offset="50%" stop-color="#FFD426"/>
+      <stop offset="100%" stop-color="#EB9E0A"/>
+    </linearGradient>
+    <linearGradient id="griddle-hot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2B2426"/>
+      <stop offset="50%" stop-color="#3F3436"/>
+      <stop offset="100%" stop-color="#261F21"/>
+    </linearGradient>
+    <filter id="glow-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="lantern-halo" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <!-- Night market twilight sky -->
+  <rect width="960" height="600" fill="url(#sky-night)"/>
+
+  <!-- Distant city alley roofs silhouette -->
+  <path d="M0 410 L0 260 L74 260 L74 218 L156 218 L156 290 L215 290 L215 410 Z" fill="#18111B" opacity="0.72"/>
+  <path d="M760 410 L760 250 L830 250 L830 198 L915 198 L915 270 L960 270 L960 410 Z" fill="#18111B" opacity="0.72"/>
+
+  <!-- Warm glowing night street bokeh -->
+  <g opacity="0.52" filter="url(#glow-blur)">
+    <circle cx="96" cy="180" r="36" fill="#FF9838"/>
+    <circle cx="152" cy="316" r="28" fill="#FFD166"/>
+    <circle cx="848" cy="170" r="42" fill="#FF8C2B"/>
+    <circle cx="886" cy="322" r="30" fill="#FFE082"/>
+    <circle cx="480" cy="330" r="220" fill="url(#stall-aura)"/>
+  </g>
+
+  <!-- Twinkling stars & crescent moon -->
+  <g fill="#FFF3C4">
+    <circle cx="122" cy="72" r="2.2" opacity="0.8"/>
+    <circle cx="204" cy="48" r="1.8" opacity="0.65"/>
+    <circle cx="774" cy="64" r="2.5" opacity="0.85"/>
+    <circle cx="868" cy="86" r="2" opacity="0.7"/>
+    <path d="M826 52 A22 22 0 1 0 854 80 A17 17 0 1 1 826 52 Z" opacity="0.9"/>
+  </g>
+
+  <!-- Night street ground reflection -->
+  <rect x="0" y="510" width="960" height="90" fill="#21120E"/>
+  <ellipse cx="480" cy="542" rx="340" ry="34" fill="#FF8F33" opacity="0.18" filter="url(#glow-blur)"/>
+
+  <!-- Wooden Stall Frame & Back Interior -->
+  <rect x="170" y="138" width="620" height="392" rx="14" fill="#3B1D12" stroke="#241009" stroke-width="5"/>
+  <!-- Warm glowing interior wall -->
+  <rect x="192" y="172" width="576" height="236" rx="8" fill="#6E351A"/>
+  <rect x="192" y="172" width="576" height="236" rx="8" fill="url(#stall-aura)" opacity="0.75"/>
+
+  <!-- Interior shelf with spice jars & bowls -->
+  <rect x="210" y="256" width="540" height="10" rx="3" fill="#4A2110"/>
+  <g>
+    <rect x="234" y="226" width="22" height="30" rx="5" fill="#FFE5B4" stroke="#6E351A" stroke-width="2"/>
+    <rect x="262" y="232" width="20" height="24" rx="4" fill="#FF9248" stroke="#6E351A" stroke-width="2"/>
+    <rect x="674" y="224" width="24" height="32" rx="5" fill="#FFD166" stroke="#6E351A" stroke-width="2"/>
+    <ellipse cx="722" cy="248" rx="18" ry="8" fill="#FFF3DC" stroke="#6E351A" stroke-width="2"/>
+    <ellipse cx="722" cy="240" rx="18" ry="8" fill="#FFF3DC" stroke="#6E351A" stroke-width="2"/>
+  </g>
+
+  <!-- THE THREE CATS BEHIND THE STALL COUNTER -->
+  <!-- 1. Left: Boss Ju (Orange Tabby Chef Cat) -->
+  <g transform="translate(310, 324)">
+    <!-- Body & Indigo Apron -->
+    <path d="M-56 96 C-58 34 -36 8 0 8 C36 8 58 34 56 96 Z" fill="#2D3854" stroke="#181F30" stroke-width="3.5"/>
+    <path d="M-36 16 L-26 -8 M36 16 L26 -8" stroke="#E06A24" stroke-width="7" stroke-linecap="round"/>
+    <!-- Ears -->
+    <path d="M-44 -58 L-52 -96 L-20 -76 Z" fill="#F59338" stroke="#6E3210" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M44 -58 L52 -96 L20 -76 Z" fill="#F59338" stroke="#6E3210" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Head -->
+    <ellipse cx="0" cy="-34" rx="54" ry="48" fill="#F59338" stroke="#6E3210" stroke-width="3.8"/>
+    <ellipse cx="0" cy="-14" rx="34" ry="22" fill="#FFF3DC"/>
+    <!-- Chef white headband -->
+    <path d="M-52 -56 Q0 -70 52 -56 L49 -44 Q0 -58 -49 -44 Z" fill="#FFFDF7" stroke="#6E3210" stroke-width="3"/>
+    <!-- Happy smiling eyes -->
+    <path d="M-28 -32 Q-18 -44 -8 -32 M8 -32 Q18 -44 28 -32" fill="none" stroke="#4D210B" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-10 -12 Q0 -4 10 -12" fill="none" stroke="#5E290F" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="-30" cy="-20" r="8" fill="#FF8566" opacity="0.5"/>
+    <circle cx="30" cy="-20" r="8" fill="#FF8566" opacity="0.5"/>
+    <!-- Spatula paw -->
+    <path d="M46 42 L74 12" stroke="#B56A32" stroke-width="6" stroke-linecap="round"/>
+    <rect x="66" y="-4" width="22" height="18" rx="4" transform="rotate(-42 77 5)" fill="#D99452" stroke="#5E2E0C" stroke-width="2.5"/>
+  </g>
+
+  <!-- 2. Center Star: Jiaojiao in bright yellow banana pullover hoodie! -->
+  <g transform="translate(480, 326)">
+    <!-- Banana stem tip -->
+    <path d="M-2 -96 C4 -120 26 -130 38 -124 C42 -120 34 -108 20 -92 Z" fill="url(#banana-h)" stroke="#8F4F06" stroke-width="3.2"/>
+    <circle cx="38" cy="-122" r="5" fill="#593012"/>
+    <!-- Banana hoodie torso -->
+    <path d="M-54 94 C-56 32 -36 6 0 6 C36 6 56 32 54 94 Z" fill="url(#banana-h)" stroke="#8F4F06" stroke-width="3.8"/>
+    <!-- Peel flaps -->
+    <path d="M-38 14 C-62 20 -72 38 -62 50 C-50 56 -38 42 -28 28 Z" fill="#FFF7D1" stroke="#8F4F06" stroke-width="3"/>
+    <path d="M38 14 C62 20 72 38 62 50 C50 56 38 42 28 28 Z" fill="#FFF7D1" stroke="#8F4F06" stroke-width="3"/>
+    <!-- Hood -->
+    <ellipse cx="0" cy="-38" rx="56" ry="56" fill="url(#banana-h)" stroke="#8F4F06" stroke-width="4"/>
+    <!-- Inner cream cat face -->
+    <ellipse cx="0" cy="-34" rx="42" ry="40" fill="#FFF8EC" stroke="#7A401B" stroke-width="3"/>
+    <!-- BIG Golden-Amber Eyes -->
+    <g transform="translate(-17, -36)">
+      <ellipse cx="0" cy="0" rx="11" ry="12.5" fill="#FFFFFF" stroke="#421C0A" stroke-width="2.2"/>
+      <ellipse cx="0.5" cy="1" rx="9" ry="10.5" fill="#F29E00"/>
+      <ellipse cx="0.5" cy="0.5" rx="4.5" ry="5.5" fill="#3B1A06"/>
+      <circle cx="-3.5" cy="-4" r="3.2" fill="#FFFFFF"/>
+      <circle cx="3.5" cy="3.5" r="1.5" fill="#FFF6BF"/>
+    </g>
+    <g transform="translate(17, -36)">
+      <ellipse cx="0" cy="0" rx="11" ry="12.5" fill="#FFFFFF" stroke="#421C0A" stroke-width="2.2"/>
+      <ellipse cx="-0.5" cy="1" rx="9" ry="10.5" fill="#F29E00"/>
+      <ellipse cx="-0.5" cy="0.5" rx="4.5" ry="5.5" fill="#3B1A06"/>
+      <circle cx="-3.5" cy="-4" r="3.2" fill="#FFFFFF"/>
+      <circle cx="3.5" cy="3.5" r="1.5" fill="#FFF6BF"/>
+    </g>
+    <ellipse cx="-26" cy="-21" rx="8" ry="4.5" fill="#FF8E7A" opacity="0.55"/>
+    <ellipse cx="26" cy="-21" rx="8" ry="4.5" fill="#FF8E7A" opacity="0.55"/>
+    <path d="M-8 -18 Q0 -11 8 -18" fill="none" stroke="#6B3318" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Holding up a golden fishcake skewer -->
+    <g transform="translate(54, -22) rotate(14)">
+      <line x1="0" y1="54" x2="0" y2="-16" stroke="#C98A46" stroke-width="4" stroke-linecap="round"/>
+      <rect x="-12" y="-2" width="24" height="16" rx="7" fill="#F5A132" stroke="#8A3B09" stroke-width="2.2"/>
+      <rect x="-11" y="16" width="22" height="16" rx="7" fill="#F5A132" stroke="#8A3B09" stroke-width="2.2"/>
+    </g>
+  </g>
+
+  <!-- 3. Right: Sooty (Black Treasurer Cat with Glasses) -->
+  <g transform="translate(652, 326)">
+    <!-- Body -->
+    <path d="M-48 94 C-50 36 -30 12 0 12 C30 12 50 36 48 94 Z" fill="#2A242E" stroke="#141017" stroke-width="3.5"/>
+    <!-- Orange bandana -->
+    <path d="M-36 12 Q0 32 36 12 L22 44 Q0 58 -22 44 Z" fill="#E86A24" stroke="#6E2408" stroke-width="2.8"/>
+    <!-- Ears -->
+    <path d="M-38 -56 L-48 -100 L-14 -74 Z" fill="#2A242E" stroke="#141017" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M38 -56 L48 -100 L14 -74 Z" fill="#2A242E" stroke="#141017" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Head -->
+    <ellipse cx="0" cy="-34" rx="48" ry="44" fill="#2A242E" stroke="#141017" stroke-width="3.8"/>
+    <!-- Golden eyes -->
+    <circle cx="-18" cy="-34" r="9.5" fill="#F7B529"/>
+    <ellipse cx="-18" cy="-34" rx="3.5" ry="6.5" fill="#181214"/>
+    <circle cx="-21" cy="-37" r="2.6" fill="#FFFFFF"/>
+    <circle cx="18" cy="-34" r="9.5" fill="#F7B529"/>
+    <ellipse cx="18" cy="-34" rx="3.5" ry="6.5" fill="#181214"/>
+    <circle cx="15" cy="-37" r="2.6" fill="#FFFFFF"/>
+    <!-- Round glasses -->
+    <g stroke="#D98B38" stroke-width="3.2" fill="none">
+      <circle cx="-18" cy="-34" r="14"/>
+      <circle cx="18" cy="-34" r="14"/>
+      <line x1="-4" y1="-34" x2="4" y2="-34"/>
+    </g>
+    <path d="M-8 -14 Q0 -9 9 -15" fill="none" stroke="#DFCFC5" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Hot Iron Griddle & Sizzling Golden Fishcakes on Counter -->
+  <g transform="translate(230, 384)">
+    <rect x="0" y="16" width="210" height="22" rx="6" fill="url(#griddle-hot)" stroke="#171214" stroke-width="3"/>
+    <!-- Golden sizzling fishcakes -->
+    <rect x="18" y="4" width="44" height="18" rx="8" fill="#FFA938" stroke="#8A3B09" stroke-width="2.4"/>
+    <rect x="74" y="2" width="46" height="20" rx="8" fill="#FFB84D" stroke="#8A3B09" stroke-width="2.4"/>
+    <rect x="132" y="5" width="44" height="17" rx="8" fill="#FFA033" stroke="#8A3B09" stroke-width="2.4"/>
+    <!-- Rising savory steam wisps -->
+    <g stroke="#FFF4DC" stroke-width="3.5" stroke-linecap="round" fill="none" opacity="0.72">
+      <path d="M38 -4 Q28 -26 42 -48"/>
+      <path d="M98 -8 Q110 -32 94 -58"/>
+      <path d="M154 -4 Q146 -26 160 -46"/>
+    </g>
+  </g>
+
+  <!-- Ceramic cup of skewers on right of counter -->
+  <g transform="translate(692, 378)">
+    <rect x="-18" y="6" width="36" height="36" rx="6" fill="#FFF3E0" stroke="#7A4320" stroke-width="2.8"/>
+    <rect x="-16" y="16" width="32" height="8" fill="#E66C24"/>
+    <line x1="-8" y1="6" x2="-14" y2="-20" stroke="#C98A46" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="2" y1="6" x2="4" y2="-24" stroke="#C98A46" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="10" y1="6" x2="18" y2="-18" stroke="#C98A46" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Main Handcrafted Wooden Stall Counter -->
+  <rect x="148" y="410" width="664" height="26" rx="8" fill="#D17F41" stroke="#4D230E" stroke-width="4"/>
+  <rect x="166" y="436" width="628" height="104" rx="6" fill="url(#wood-counter)" stroke="#3D1A0A" stroke-width="4"/>
+  <!-- Vertical timber slats -->
+  <g stroke="#4D230E" stroke-width="2.5" opacity="0.55">
+    <line x1="246" y1="438" x2="246" y2="538"/>
+    <line x1="326" y1="438" x2="326" y2="538"/>
+    <line x1="406" y1="438" x2="406" y2="538"/>
+    <line x1="486" y1="438" x2="486" y2="538"/>
+    <line x1="566" y1="438" x2="566" y2="538"/>
+    <line x1="646" y1="438" x2="646" y2="538"/>
+    <line x1="726" y1="438" x2="726" y2="538"/>
+  </g>
+  <!-- Front hanging menu wooden plaque -->
+  <rect x="412" y="454" width="136" height="68" rx="8" fill="#FFF3DC" stroke="#6E351A" stroke-width="3.5"/>
+  <circle cx="446" cy="488" r="14" fill="#FF9E38"/>
+  <path d="M472 478 H528 M472 492 H520 M472 504 H512" stroke="#7A3A15" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Stall Roof Awning & Warm Noren Curtains -->
+  <path d="M124 148 L168 92 L792 92 L836 148 Z" fill="url(#wood-dark)" stroke="#241009" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Striped scalloped awning trim -->
+  <g stroke="#2B1208" stroke-width="3">
+    <rect x="136" y="144" width="688" height="22" rx="6" fill="#E8621E"/>
+    <rect x="196" y="144" width="64" height="22" fill="#FFF1D6"/>
+    <rect x="324" y="144" width="64" height="22" fill="#FFF1D6"/>
+    <rect x="452" y="144" width="56" height="22" fill="#FFF1D6"/>
+    <rect x="572" y="144" width="64" height="22" fill="#FFF1D6"/>
+    <rect x="700" y="144" width="64" height="22" fill="#FFF1D6"/>
+  </g>
+
+  <!-- Roof Wooden Signboard with glowing crest -->
+  <rect x="364" y="44" width="232" height="62" rx="14" fill="#FFF3DC" stroke="#5C2810" stroke-width="5"/>
+  <rect x="374" y="52" width="212" height="46" rx="9" fill="none" stroke="#E06A24" stroke-width="2.5"/>
+  <!-- Three cute cat-ear silhouettes on sign -->
+  <g fill="#E06A24">
+    <circle cx="422" cy="77" r="11"/>
+    <path d="M412 72 L410 60 L420 68 Z M432 72 L434 60 L424 68 Z"/>
+    <circle cx="480" cy="77" r="13" fill="#F5B418"/>
+    <path d="M468 72 L466 58 L478 67 Z M492 72 L494 58 L482 67 Z" fill="#F5B418"/>
+    <circle cx="538" cy="77" r="11" fill="#3B2D36"/>
+    <path d="M528 72 L526 60 L536 68 Z M548 72 L550 60 L540 68 Z" fill="#3B2D36"/>
+  </g>
+
+  <!-- Glowing Hanging Orange Paper Lanterns (Left & Right) -->
+  <g transform="translate(154, 166)">
+    <circle cx="0" cy="54" r="56" fill="#FF9838" opacity="0.45" filter="url(#lantern-halo)"/>
+    <line x1="0" y1="0" x2="0" y2="18" stroke="#2B1208" stroke-width="3.5"/>
+    <rect x="-14" y="16" width="28" height="8" rx="3" fill="#2B1208"/>
+    <ellipse cx="0" cy="52" rx="28" ry="34" fill="url(#lantern-glow)" stroke="#9C3108" stroke-width="2.5"/>
+    <path d="M-26 42 Q0 49 26 42 M-28 56 Q0 63 28 56" fill="none" stroke="#9C3108" stroke-width="1.8" opacity="0.55"/>
+    <rect x="-12" y="84" width="24" height="7" rx="3" fill="#2B1208"/>
+    <line x1="0" y1="91" x2="0" y2="112" stroke="#E05B1B" stroke-width="3"/>
+  </g>
+
+  <g transform="translate(806, 166)">
+    <circle cx="0" cy="54" r="56" fill="#FF9838" opacity="0.45" filter="url(#lantern-halo)"/>
+    <line x1="0" y1="0" x2="0" y2="18" stroke="#2B1208" stroke-width="3.5"/>
+    <rect x="-14" y="16" width="28" height="8" rx="3" fill="#2B1208"/>
+    <ellipse cx="0" cy="52" rx="28" ry="34" fill="url(#lantern-glow)" stroke="#9C3108" stroke-width="2.5"/>
+    <path d="M-26 42 Q0 49 26 42 M-28 56 Q0 63 28 56" fill="none" stroke="#9C3108" stroke-width="1.8" opacity="0.55"/>
+    <rect x="-12" y="84" width="24" height="7" rx="3" fill="#2B1208"/>
+    <line x1="0" y1="91" x2="0" y2="112" stroke="#E05B1B" stroke-width="3"/>
+  </g>
+
+  <!-- Cozy wooden stools in front of the stall -->
+  <g fill="#9A5121" stroke="#3D1A0A" stroke-width="3">
+    <rect x="242" y="514" width="62" height="12" rx="4"/>
+    <line x1="254" y1="526" x2="248" y2="564" stroke-width="6"/>
+    <line x1="292" y1="526" x2="298" y2="564" stroke-width="6"/>
+
+    <rect x="656" y="514" width="62" height="12" rx="4"/>
+    <line x1="668" y1="526" x2="662" y2="564" stroke-width="6"/>
+    <line x1="706" y1="526" x2="712" y2="564" stroke-width="6"/>
+  </g>
+</svg>

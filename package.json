@@ -1,0 +1,12 @@
+{
+  "name": "sanmao-fishcake-stall",
+  "version": "1.0.0",
+  "description": "三猫鱼饼摊 / Sanmao's Fishcake Stall — Bilingual IP Official Website",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
