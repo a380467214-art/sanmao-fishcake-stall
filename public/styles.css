@@ -406,57 +406,6 @@ button {
   );
 }
 
-/* Subtle animated steam rising over the taiyaki plate */
-.steam-layer {
-  position: absolute;
-  left: 28%;
-  bottom: 14%;
-  width: 16%;
-  height: 22%;
-  pointer-events: none;
-  z-index: 2;
-}
-
-.steam-wisp {
-  position: absolute;
-  bottom: 0;
-  width: 18px;
-  height: 46px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 246, 232, 0.34) 0%, rgba(255, 246, 232, 0) 72%);
-  filter: blur(6px);
-  animation: riseSteam 4s ease-in-out infinite;
-}
-
-.steam-wisp:nth-child(1) {
-  left: 12%;
-  animation-delay: 0s;
-}
-.steam-wisp:nth-child(2) {
-  left: 48%;
-  animation-delay: 1.3s;
-  width: 22px;
-  height: 54px;
-}
-.steam-wisp:nth-child(3) {
-  left: 78%;
-  animation-delay: 2.6s;
-}
-
-@keyframes riseSteam {
-  0% {
-    transform: translateY(10px) scale(0.75);
-    opacity: 0;
-  }
-  35% {
-    opacity: 0.65;
-  }
-  100% {
-    transform: translateY(-48px) translateX(6px) scale(1.35);
-    opacity: 0;
-  }
-}
-
 /* Integrated Live Channel Strip beneath Hero Still */
 .hero-telemetry {
   display: grid;
