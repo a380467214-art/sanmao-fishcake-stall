@@ -3,108 +3,87 @@
     zh: {
       pageTitle: "三猫鱼饼摊 | Sanmao's Fishcake Stall — 深夜治愈猫咪竖屏短剧",
       metaDescription:
-        "三猫鱼饼摊 / Sanmao's Fishcake Stall：江南老街最热闹的猫咪鱼饼小摊，爆笑与治愈并存的 AI 竖屏短剧。认识硬汉摊主灰总、穿明黄香蕉装的精算师二当家娇娇和首席试吃员圆宝。",
+        "三猫鱼饼摊 / Sanmao's Fishcake Stall：江南老街最热闹的猫咪鱼饼小摊，爆笑与治愈并存的 AI 竖屏短剧。实时同步 YouTube @ThreeRescueCats 最新剧集。",
       'brand.name': '三猫鱼饼摊',
       'brand.sub': "Sanmao's Fishcake Stall",
       'nav.home': '首页',
+      'nav.episodes': '最新短剧',
       'nav.cats': '主角档案',
-      'nav.episodes': '精选剧集',
       'nav.follow': '多平台关注',
 
-      'hero.kicker': '江南老街 · 暖橙烟火气',
+      'hero.kicker': '江南老街 · 深夜治愈系竖屏短剧',
       'hero.title': '三猫鱼饼摊',
-      'hero.dualTitle': "Sanmao's Fishcake Stall",
-      'hero.tagline': '江南老街最热闹的猫咪鱼饼小摊，爆笑与治愈并存的 AI 竖屏短剧。',
-      'hero.ctaWatch': '立即看最新短片',
-      'hero.ctaCats': '认识三位猫掌柜',
-      'hero.meta1Value': '21:00 — 02:00',
-      'hero.meta1Label': '深夜营业氛围',
-      'hero.meta2Value': '3 位猫掌柜',
-      'hero.meta2Label': '各有绝活的治愈天团',
-      'hero.meta3Value': '每周三 / 五 / 日',
-      'hero.meta3Label': '竖屏短剧准时开摊',
+      'hero.dualTitle': "Sanmao's Fishcake Stall · Three Rescue Cats",
+      'hero.tagline':
+        '深夜街头最热闹的猫咪鱼饼小摊，爆笑与治愈并存的 AI 竖屏短剧。三位真实救助猫咪领衔主演，每两日上新。',
+      'hero.ctaWatch': '观看最新一集',
+      'hero.ctaChannel': '订阅 @ThreeRescueCats',
       'hero.imgAlt':
-        '三猫鱼饼摊江南老街夜景合影：戴棕色牛仔帽穿深灰马甲的灰总、双金琥珀大眼穿明黄香蕉装的娇娇和戴白蕾丝绿领结的圆宝',
-      'hero.orderBtn': '再来一串鱼饼',
+        '三猫鱼饼摊江南老街夜景合影：戴棕色牛仔帽的灰总、穿明黄香蕉装的娇娇与戴白蕾丝绿领结的圆宝',
 
-      'cats.eyebrow': 'MEET THE CREW · 主角档案卡',
-      'cats.title': '老街鱼饼摊的三位宝藏猫掌柜',
+      'telemetry.channelLabel': '实时同步频道',
+      'telemetry.latestLabel': '最新剧集上线',
+      'telemetry.countLabel': '已上线竖屏短剧',
+      'telemetry.cadenceLabel': '频道更新频率',
+      'telemetry.cadenceValue': '每 2 天更新',
+
+      'episodes.eyebrow': 'LIVE CHANNEL FEED · 频道实时同步',
+      'episodes.title': '最新上线短剧',
+      'episodes.desc':
+        '直连 YouTube @ThreeRescueCats 频道自动更新。新短片一经发布即自动置顶，点击下方任意海报即可切换页内播放。',
+      'episodes.refreshBtn': '刷新频道数据',
+      'episodes.channelLink': '打开频道全部 Shorts',
+      'episodes.playInline': '点击页内播放',
+      'episodes.watchOnYoutube': '前往 YouTube Shorts 观看',
+      'episodes.copyEpisodeLink': '复制本集链接',
+      'episodes.libraryTitle': '全部频道剧集',
+
+      'cats.eyebrow': 'MEET THE CAST · 三猫主角档案',
+      'cats.title': '老街鱼饼摊的三位猫掌柜',
       'cats.desc':
-        '一个负责扛住摊子摆老板架子、一个负责精打细算当门面、一个负责试吃干饭招福气——每晚都在青砖巷口闹出笑声，也端出一份热气腾腾的慰藉。',
-      'cats.hearLine': '听TA说一句',
+        '由三只真实救助猫咪本色出演——硬汉老板灰总、精算师二当家娇娇与干饭王试吃员圆宝，每晚在暖橙灯笼下端出热乎鱼饼与笑声。',
+      'cats.hearLine': '换一句台词',
 
       'cats.huizong.imgAlt':
-        '灰总：灰白双色长毛猫，头戴棕色皮质牛仔帽、身穿深灰无袖小马甲的硬汉摊主',
+        '灰总 Boss Grey：灰白长毛猫，头戴棕色牛仔帽、身穿深灰小马甲，摊前摆着刚出锅的鱼饼',
       'cats.huizong.role': '硬汉摊主 · 老板担当',
       'cats.huizong.name': '灰总',
-      'cats.huizong.sub': 'Huizong',
+      'cats.huizong.sub': 'Boss Grey',
       'cats.huizong.bio':
-        '戴着缝线棕色皮质牛仔帽、身穿深灰小马甲的灰白长毛大老板。平时爱摆硬汉臭脸、嘴硬心软，关键时刻总能挥锤稳住全场火候，是整个鱼饼摊最靠谱的主心骨。',
+        '戴着棕色皮质牛仔帽、身穿深灰小马甲的灰白长毛大老板。平时板着脸一脸严肃，剁起鱼饼却节奏拉满，嘴硬心软是整个老街小摊的主心骨。',
       'cats.huizong.trait1': '棕色牛仔帽',
       'cats.huizong.trait2': '深灰小马甲',
       'cats.huizong.trait3': '嘴硬心软老板',
 
       'cats.jiaojiao.imgAlt':
-        '娇娇：雪白扁脸波斯长毛猫，拥有对称明亮双金琥珀大眼，穿明黄套头大香蕉装的精算师二当家',
+        '娇娇 Jojo：双金琥珀大眼、穿明黄套头香蕉装的雪白波斯萌猫，身前放着复古木算盘',
       'cats.jiaojiao.role': '精算师二当家 · 招牌萌猫',
       'cats.jiaojiao.name': '娇娇',
-      'cats.jiaojiao.sub': 'Jiaojiao',
+      'cats.jiaojiao.sub': 'Jojo',
       'cats.jiaojiao.bio':
-        '雪白扁脸波斯系小可爱，拥有一双明亮清澈的对称金琥珀色大眼睛，常年穿着明黄套头大香蕉装（头顶和胸口都带棕色香蕉蒂）。表面呆萌高冷，实际是把账本算得分毫不差的小摊精算师二当家。',
+        '拥有清澈双金琥珀大眼、常年穿着明黄套头香蕉装的招牌萌猫。看似淡定乖巧，其实一手算盘分毫不差，总能在危机时刻掏出绝妙点子救场。',
       'cats.jiaojiao.trait1': '双金琥珀大眼',
       'cats.jiaojiao.trait2': '明黄套头香蕉装',
       'cats.jiaojiao.trait3': '小摊精算师',
 
       'cats.yuanbao.imgAlt':
-        '圆宝：胖乎乎白底三花扁脸长毛猫，脖戴白色蕾丝花边领和深绿色蝴蝶结的首席试吃员',
+        '圆宝 Bao：胖乎乎白底三花猫，戴白蕾丝花边领与深绿蝴蝶结，守着满满一盘金黄鱼饼',
       'cats.yuanbao.role': '干饭王 · 首席试吃员',
       'cats.yuanbao.name': '圆宝',
-      'cats.yuanbao.sub': 'Yuanbao',
+      'cats.yuanbao.sub': 'Bao',
       'cats.yuanbao.bio':
-        '胖乎乎的白底三花扁脸长毛猫，脖戴标志性白色蕾丝花边领与深绿色蝴蝶结。自封小摊首席试吃员，颠勺偶尔翻车粘天花板，干饭永远冲在第一线，是全老街最讨喜的招财福将。',
+        '戴着白色蕾丝花边领与深绿蝴蝶结的胖三花小可爱。新年减肥计划永远撑不过一盘热鱼饼，颠勺偶尔把鱼饼甩上天花板，却是全街最招财的开心果。',
       'cats.yuanbao.trait1': '白蕾丝绿领结',
       'cats.yuanbao.trait2': '头号干饭王',
-      'cats.yuanbao.trait3': '老街招财福将',
-
-      'episodes.eyebrow': 'FEATURED SHORTS · 精选剧集入口',
-      'episodes.title': '最新热映短片与开摊排期',
-      'episodes.desc':
-        '一分钟刷完一顿暖胃又上头的老街小剧场，随时点开最新上线短片，提前锁定下一集看点。',
-      'episodes.featured.imgAlt': '《猫咪剁鱼饼舞 / Cat Fishcake Chop Dance》竖屏短片封面',
-      'episodes.featured.format': '9:16 竖屏短剧',
-      'episodes.featured.playHint': '点击页内试看',
-      'episodes.featured.badge': 'EP.01 · 最新上线',
-      'episodes.featured.title': '《猫咪剁鱼饼舞》',
-      'episodes.featured.summary':
-        '老街巷口灯笼亮起，案板砰砰冒热气！硬汉灰总挥锤剁出魔性鼓点，圆宝一秒装乖晃爪子，穿明黄香蕉装的娇娇淡定监工，三只猫带来全网最上头又治愈的剁鱼饼舞。',
-      'episodes.featured.tag1': '#爆笑踩点',
-      'episodes.featured.tag2': '#香蕉装娇娇',
-      'episodes.featured.tag3': '#灰总圆宝反差萌',
-      'episodes.featured.watchBtn': '前往 YouTube Shorts 观看',
-      'episodes.scheduleTitle': '剧集排期预告',
-      'episodes.cadence': '周三 · 周五 · 周日 21:00',
-      'episodes.ep2.slot': '下周三 21:00 上线',
-      'episodes.ep2.title': '《胖猫颠勺粘天花板》',
-      'episodes.ep2.desc':
-        '圆宝自信大展颠勺绝技，一甩锅鱼饼竟“啪”地粘上了天花板！三只猫仰头石化，最后鱼饼居然精准落在了灰总牛仔帽上？',
-      'episodes.ep3.slot': '下周五 21:00 上线',
-      'episodes.ep3.title': '《娇娇的账本大危机》',
-      'episodes.ep3.desc':
-        '小摊突然爆单！精算师娇娇把算盘拨出火星，灰总硬撑出餐火候，圆宝一边擦汗一边忍不住“例行试吃”差点把账弄花。',
-      'episodes.ep4.slot': '下周日 21:00 上线',
-      'episodes.ep4.title': '《老街深夜最后一锅鱼饼》',
-      'episodes.ep4.desc':
-        '微雨深夜，收摊前迎来一位淋湿的加班人。灰总重燃铁板，娇娇悄悄抹掉零头，圆宝推过自己藏着的最后一串金黄鱼饼。',
+      'cats.yuanbao.trait3': '喜剧气氛担当',
 
       'follow.eyebrow': 'FOLLOW THE STALL · 多平台关注入口',
       'follow.title': '来这些平台蹲守三猫开摊',
       'follow.desc':
-        '抖音、微信视频号与 YouTube Shorts 同步更新，不错过每一集爆笑日常、花絮彩蛋和深夜治愈瞬间。',
-      'follow.youtube.title': 'YouTube Shorts',
-      'follow.youtube.handle': '双语字幕 · 全球同步首播',
+        'YouTube Shorts、抖音与微信视频号多平台同步更新，订阅关注不错过每一集老街爆笑与治愈瞬间。',
       'follow.youtube.desc':
-        '高清竖屏直达最新剧集《猫咪剁鱼饼舞》，支持中英双语观剧与海外粉丝弹幕互动，点击即可立刻订阅追更。',
-      'follow.youtube.cta': '直达 YouTube Shorts',
+        '官方主频道，每 2 天更新高清 9:16 竖屏猫咪短剧，片尾还会附上三只真实救助猫咪的生活花絮照。',
+      'follow.youtube.cta': '直达 YouTube 频道',
       'follow.douyin.title': '抖音 Douyin',
       'follow.douyin.handle': '搜索：三猫鱼饼摊',
       'follow.douyin.desc':
@@ -122,120 +101,98 @@
     },
 
     en: {
-      pageTitle: "Sanmao's Fishcake Stall | 三猫鱼饼摊 — Late-Night Healing Cat AI Shorts",
+      pageTitle: "Sanmao's Fishcake Stall | 三猫鱼饼摊 — Late-Night Healing Cat Shorts",
       metaDescription:
-        "Sanmao's Fishcake Stall: the liveliest cat fishcake stall on a Jiangnan old street — meet tough boss Huizong, banana-suited accountant Jiaojiao, and chief foodie Yuanbao.",
+        "Sanmao's Fishcake Stall (@ThreeRescueCats): the liveliest late-night cat fishcake stall on a Jiangnan old street — live-synced vertical AI cat comedy shorts.",
       'brand.name': "Sanmao's Fishcake Stall",
       'brand.sub': '三猫鱼饼摊',
       'nav.home': 'Home',
-      'nav.cats': 'Meet the Cats',
       'nav.episodes': 'Episodes',
+      'nav.cats': 'The Cast',
       'nav.follow': 'Follow Us',
 
-      'hero.kicker': 'JIANGNAN OLD STREET · LANTERN VIBES',
+      'hero.kicker': 'JIANGNAN OLD STREET · VERTICAL CAT SHORTS',
       'hero.title': "Sanmao's Fishcake Stall",
-      'hero.dualTitle': '三猫鱼饼摊',
+      'hero.dualTitle': '三猫鱼饼摊 · Three Rescue Cats',
       'hero.tagline':
-        'The liveliest cat fishcake stall on a Jiangnan old street — a hilarious & heartwarming vertical AI short series.',
-      'hero.ctaWatch': 'Watch Latest Short',
-      'hero.ctaCats': 'Meet the Three Cats',
-      'hero.meta1Value': '9 PM — 2 AM',
-      'hero.meta1Label': 'Midnight Stall Mood',
-      'hero.meta2Value': '3 Iconic Cats',
-      'hero.meta2Label': 'Comedy & Comfort Crew',
-      'hero.meta3Value': 'Wed · Fri · Sun',
-      'hero.meta3Label': 'Fresh Vertical Episodes',
+        'The liveliest late-night cat fishcake stall on the street — a hilarious & heartwarming vertical AI short series starring three real rescue cats, updated every 2 days.',
+      'hero.ctaWatch': 'Watch Latest Episode',
+      'hero.ctaChannel': 'Subscribe @ThreeRescueCats',
       'hero.imgAlt':
-        "Cinematic night portrait of Sanmao's Fishcake Stall featuring Huizong in a brown cowboy hat and dark grey vest, Jiaojiao with bright dual golden-amber eyes in a yellow banana costume, and Yuanbao in a white lace collar with dark green bow tie",
-      'hero.orderBtn': 'Order a Warm Skewer',
+        "Cinematic Jiangnan night portrait of Boss Grey in a brown cowboy hat, Jojo in a bright yellow banana hoodie, and Bao in a white lace collar with dark green bow tie",
 
-      'cats.eyebrow': 'MEET THE CREW · CHARACTER PROFILES',
-      'cats.title': 'Three Beloved Cats Behind the Old-Street Counter',
+      'telemetry.channelLabel': 'Live Synced Channel',
+      'telemetry.latestLabel': 'Latest Release',
+      'telemetry.countLabel': 'Shorts Live',
+      'telemetry.cadenceLabel': 'Release Pace',
+      'telemetry.cadenceValue': 'Every 2 Days',
+
+      'episodes.eyebrow': 'LIVE CHANNEL FEED · AUTO-SYNCED',
+      'episodes.title': 'Latest Episodes',
+      'episodes.desc':
+        'Automatically synced with YouTube @ThreeRescueCats. New uploads surface here immediately — pick any poster below to watch inside the theater.',
+      'episodes.refreshBtn': 'Sync Channel',
+      'episodes.channelLink': 'All Shorts on YouTube',
+      'episodes.playInline': 'Play Preview Here',
+      'episodes.watchOnYoutube': 'Watch on YouTube Shorts',
+      'episodes.copyEpisodeLink': 'Copy Episode Link',
+      'episodes.libraryTitle': 'All Channel Episodes',
+
+      'cats.eyebrow': 'MEET THE CAST · CHARACTER DOSSIERS',
+      'cats.title': 'Three Rescue Cats Behind the Midnight Counter',
       'cats.desc':
-        'One keeps the stall steady with grumpy boss energy, one balances every coin in a banana hoodie, and one leads the taste-test crew — serving laughs and warm comfort every night.',
-      'cats.hearLine': 'Hear a Line',
+        'Inspired by three real rescue cats — grumpy boss Boss Grey, banana-hoodie accountant Jojo, and chief foodie Bao serving sizzling laughs every night.',
+      'cats.hearLine': 'Next Line',
 
       'cats.huizong.imgAlt':
-        'Huizong: grey-and-white fluffy long-haired cat wearing a stitched brown leather cowboy hat and dark grey vest',
+        'Boss Grey (Huizong): grey-and-white fluffy cat in a brown leather cowboy hat and dark grey vest beside steaming golden fishcakes',
       'cats.huizong.role': 'Grumpy Boss · Stall Captain',
-      'cats.huizong.name': 'Huizong',
+      'cats.huizong.name': 'Boss Grey',
       'cats.huizong.sub': '灰总',
       'cats.huizong.bio':
-        'A fluffy grey-and-white boss cat in a stitched brown leather cowboy hat and dark grey sleeveless vest. Gruff on the outside, soft-hearted inside — always holding down the griddle when rush hour hits.',
+        'A fluffy grey-and-white boss cat in a stitched brown cowboy hat and dark grey vest. Gruff expression, unstoppable chopping rhythm, and secretly the warmest heart on the alley.',
       'cats.huizong.trait1': 'Brown Cowboy Hat',
       'cats.huizong.trait2': 'Dark Grey Vest',
       'cats.huizong.trait3': 'Soft-Hearted Boss',
 
       'cats.jiaojiao.imgAlt':
-        'Jiaojiao: pure snow-white flat-faced Persian cat with two bright symmetric golden-amber eyes wearing a full yellow hooded banana costume with brown stem tips',
+        'Jojo (Jiaojiao): snow-white flat-faced Persian cat with dual golden-amber eyes in a bright yellow banana hoodie beside a vintage wooden abacus',
       'cats.jiaojiao.role': 'Clever Accountant · Star Mascot',
-      'cats.jiaojiao.name': 'Jiaojiao',
+      'cats.jiaojiao.name': 'Jojo',
       'cats.jiaojiao.sub': '娇娇',
       'cats.jiaojiao.bio':
-        'A snow-white flat-faced Persian cat with bright symmetric dual golden-amber eyes and her signature bright yellow hooded banana costume (brown stem tips at top and chest). Adorably poised yet razor-sharp with the stall’s ledger.',
+        'A pure snow-white Persian star with sparkling dual golden-amber eyes and her signature bright yellow banana hoodie. Calm, adorable, and always the clever mind saving the stall.',
       'cats.jiaojiao.trait1': 'Dual Golden-Amber Eyes',
       'cats.jiaojiao.trait2': 'Yellow Banana Hoodie',
       'cats.jiaojiao.trait3': 'Sharp Accountant',
 
       'cats.yuanbao.imgAlt':
-        'Yuanbao: chubby white-and-calico flat-faced fluffy cat wearing a white lace ruffled collar and dark green bow tie',
+        'Bao (Yuanbao): chubby white-and-calico fluffy cat wearing a white lace ruffled collar and dark green bow tie beside a full plate of fishcakes',
       'cats.yuanbao.role': 'Chief Foodie · Taste Tester',
-      'cats.yuanbao.name': 'Yuanbao',
+      'cats.yuanbao.name': 'Bao',
       'cats.yuanbao.sub': '圆宝',
       'cats.yuanbao.bio':
-        'A plump white-and-calico fluffy cat rocking a delicate white lace collar and dark green bow tie. Self-appointed chief taste tester — occasionally flips a fishcake onto the ceiling, yet always wins over the whole alley with pure lucky charm.',
+        'A plump calico fluffball rocking a white lace collar and dark green bow tie. New Year diets last five seconds around hot fishcakes, and his pan flips occasionally reach the ceiling.',
       'cats.yuanbao.trait1': 'Lace Collar & Green Bow',
       'cats.yuanbao.trait2': 'No.1 Taste Tester',
-      'cats.yuanbao.trait3': 'Alley Lucky Charm',
-
-      'episodes.eyebrow': 'FEATURED SHORTS · WATCH & SCHEDULE',
-      'episodes.title': 'Now Playing & Upcoming Episodes',
-      'episodes.desc':
-        'One-minute bursts of sizzling comedy and old-street warmth. Jump straight into our latest short and preview what is cooking next.',
-      'episodes.featured.imgAlt': 'Vertical short thumbnail for Cat Fishcake Chop Dance',
-      'episodes.featured.format': '9:16 Vertical Short',
-      'episodes.featured.playHint': 'Play Preview Here',
-      'episodes.featured.badge': 'EP.01 · OUT NOW',
-      'episodes.featured.title': 'Cat Fishcake Chop Dance',
-      'episodes.featured.summary':
-        'Lanterns glow down the Jiangnan alley! Tough boss Huizong hammers out a hypnotic beat, chubby Yuanbao snaps into instant good-cat pose, and banana-suited Jiaojiao supervises the most healing chop dance online.',
-      'episodes.featured.tag1': '#RhythmComedy',
-      'episodes.featured.tag2': '#BananaJiaojiao',
-      'episodes.featured.tag3': '#HuizongAndYuanbao',
-      'episodes.featured.watchBtn': 'Watch on YouTube Shorts',
-      'episodes.scheduleTitle': 'Upcoming Release Schedule',
-      'episodes.cadence': 'Wed · Fri · Sun at 9 PM',
-      'episodes.ep2.slot': 'Next Wed · 21:00',
-      'episodes.ep2.title': 'Fishcake Stuck on the Ceiling',
-      'episodes.ep2.desc':
-        'Yuanbao attempts a bold pan flip — and launches a golden fishcake straight onto the ceiling! All three cats freeze in disbelief until it lands right on Huizong’s cowboy hat.',
-      'episodes.ep3.slot': 'Next Fri · 21:00',
-      'episodes.ep3.title': "Jiaojiao's Ledger Crisis",
-      'episodes.ep3.desc':
-        'A sudden rush hits the stall! Accountant Jiaojiao flicks the abacus at warp speed while Huizong battles the heat and Yuanbao sneaks "quality control" bites.',
-      'episodes.ep4.slot': 'Next Sun · 21:00',
-      'episodes.ep4.title': 'The Last Batch at Midnight',
-      'episodes.ep4.desc':
-        'On a rainy late night, a tired worker arrives right before closing. Huizong reheats the griddle, Jiaojiao waives the change, and Yuanbao slides over his last hidden skewer.',
+      'cats.yuanbao.trait3': 'Comedy Wildcard',
 
       'follow.eyebrow': 'FOLLOW THE STALL · ACROSS PLATFORMS',
       'follow.title': 'Catch Every Late-Night Drop',
       'follow.desc':
-        'Streaming simultaneously on YouTube Shorts, Douyin, and WeChat Channels — follow along for new episodes, behind-the-scenes clips, and cozy midnight vibes.',
-      'follow.youtube.title': 'YouTube Shorts',
-      'follow.youtube.handle': 'Bilingual · Global Premiere',
+        'Follow across YouTube Shorts, Douyin, and WeChat Channels for fresh vertical episodes, bonus real-cat photos, and cozy alley comedy.',
       'follow.youtube.desc':
-        'Watch Cat Fishcake Chop Dance in crisp 9:16 vertical HD with bilingual captions and subscribe for every weekly release.',
-      'follow.youtube.cta': 'Open YouTube Shorts',
+        'Official home of Three Rescue Cats — fresh 9:16 vertical episodes every 2 days with real-life rescue cat bonus photos at the end.',
+      'follow.youtube.cta': 'Visit YouTube Channel',
       'follow.douyin.title': 'Douyin (抖音)',
       'follow.douyin.handle': 'Search: 三猫鱼饼摊',
       'follow.douyin.desc':
-        'Catch Huizong’s viral chop edits, Jiaojiao’s banana-hoodie moments, and Yuanbao’s kitchen bloopers by searching "三猫鱼饼摊" on Douyin.',
+        'Catch Boss Grey’s chop beats, Jojo’s banana-hoodie skits, and Bao’s kitchen chaos by searching "三猫鱼饼摊" on Douyin.',
       'follow.douyin.cta': 'Copy Douyin Handle',
       'follow.wechat.title': 'WeChat Channels (视频号)',
       'follow.wechat.handle': 'Search: 三猫鱼饼摊',
       'follow.wechat.desc':
-        'Cozy one-minute bedtime shorts made for sharing warm laughs with friends and family. Search "三猫鱼饼摊" inside WeChat Channels.',
+        'One-minute bedtime comfort stories ready to share with friends and family. Search "三猫鱼饼摊" inside WeChat Channels.',
       'follow.wechat.cta': 'Copy WeChat Name',
 
       'footer.title': "Sanmao's Fishcake Stall · 三猫鱼饼摊",
@@ -244,63 +201,50 @@
     },
   };
 
-  const STALL_QUOTES = {
-    zh: [
-      { author: '灰总：', text: '看啥看，鱼饼刚出锅还烫嘴——不过你要真累了，多送你一串也行。' },
-      { author: '娇娇：', text: '账算好啦，10 元一串现烤鱼饼！多看我两眼香蕉装不加钱喵～' },
-      { author: '圆宝：', text: '报告老板，这一锅我已经试吃过两块了，金黄酥脆可以出餐！' },
-      { author: '灰总：', text: '圆宝你给我把锅端稳了！再粘天花板扣你今天鱼饼小费！' },
-    ],
-    en: [
-      { author: 'Huizong: ', text: 'Don’t stare — fresh batch is piping hot. Though if you had a rough day, take an extra skewer.' },
-      { author: 'Jiaojiao: ', text: 'Ledger balanced! Crisp golden fishcakes at full value — admiring my banana hoodie is free!' },
-      { author: 'Yuanbao: ', text: 'Boss, I tested two pieces from this batch already. Confirmed delicious — ready to serve!' },
-      { author: 'Huizong: ', text: 'Hold that pan steady, Yuanbao! Stick one more fishcake to the ceiling and it comes out of your snacks!' },
-    ],
-  };
-
   const CAT_QUOTES = {
     huizong: {
       zh: [
         '“别盯着我帽子看，今晚鱼饼外酥里嫩，吃完赶紧回去睡个好觉。”',
-        '“别看我平时板着脸，熟客来了哪次没悄悄多刷一层酱？”',
+        '“圆宝你给我把锅端稳了！再把鱼饼甩上天花板就扣你加餐！”',
         '“小摊规矩我定——不过账本归娇娇管，我可不敢惹她。”',
       ],
       en: [
-        '"Eyes off the cowboy hat — the fishcakes are crisp tonight. Eat up and get some good rest."',
-        '"Sure I look grumpy, but when did I ever skimp on glaze for a tired regular?"',
-        '"I make the stall rules — except the ledger. That belongs to Jiaojiao, and I don’t argue."',
+        '"Eyes off the cowboy hat — tonight’s batch is crisp and warm. Eat up and get some rest."',
+        '"Hold that pan steady, Bao! Launch one more fishcake onto the ceiling and snacks are canceled!"',
+        '"I make the stall rules — except the ledger. That belongs to Jojo, and I never argue."',
       ],
     },
     jiaojiao: {
       zh: [
-        '“先说好，按账本鱼饼 10 元一串不赊账——但看在你累了一天，笑一个算附赠喵～”',
-        '“头顶和胸口的香蕉蒂都歪不了，算账也一样分毫不差！”',
-        '“圆宝又少报两串试吃库存……哼，扣他下周的蕾丝领干洗费。”',
+        '“先说好，按账本鱼饼 10 元一串不赊账——但看在你累了一天，附赠一个微笑喵～”',
+        '“寒潮来了怕什么？插上猫爪暖手炉，热鱼饼配热茶照样卖爆！”',
+        '“圆宝的新年减肥计划刚坚持了三分钟，又悄悄摸走两串试吃库存。”',
       ],
       en: [
-        '"Ledger rule: no tabs allowed — though a warm smile for a long day is completely on the house!"',
-        '"Both brown banana stem tips stay straight, and my numbers stay just as sharp!"',
-        '"Yuanbao hid two extra taste-test skewers again... charging it to his lace collar laundry fund."',
+        '"Ledger rule: no tabs — though a warm smile after a long day is completely on the house!"',
+        '"Freezing cold snap? Plug in the cat-paw heater, serve hot tea, and watch the tray sell out!"',
+        '"Bao’s New Year diet lasted three whole minutes before two taste-test skewers went missing."',
       ],
     },
     yuanbao: {
       zh: [
-        '“灰总让我先试一口热不热……嗯，酥脆度满分，再来两串才能下定论！”',
-        '“刚刚锅太滑了，鱼饼不是我甩上天花板的，它自己想飞！”',
-        '“只要我的深绿蝴蝶结戴端正，全老街都会排着队来摸招财猫～”',
+        '“新年减肥从明天开始！今天这盘金黄鱼饼我先替大家做个质检～”',
+        '“刚刚锅太滑了，鱼饼不是我甩上天花板的，是它自己想飞！”',
+        '“灰总转身的时候我绝对没有摸鱼跳舞，我只是在练习招财猫静止术！”',
       ],
       en: [
-        '"Huizong asked me to check if it’s hot... crispiness 10/10, need two more to be scientifically sure!"',
-        '"The pan was slippery! I didn’t fling the fishcake onto the ceiling — it wanted to fly!"',
-        '"As long as my dark green bow tie sits straight, the whole alley lines up for good luck!"',
+        '"My New Year diet officially starts tomorrow! Right now I must quality-test this golden batch!"',
+        '"The pan was slippery! I didn’t fling that fishcake onto the ceiling — it wanted to fly!"',
+        '"I definitely wasn’t dancing behind Boss Grey’s back — I was practicing statue pose!"',
       ],
     },
   };
 
   const state = {
     lang: 'zh',
-    stallQuoteIndex: 0,
+    channelData: null,
+    selectedVideoId: null,
+    isPlayingInline: false,
     catQuoteIndex: { huizong: 0, jiaojiao: 0, yuanbao: 0 },
     toastTimer: null,
   };
@@ -313,27 +257,380 @@
       const saved = localStorage.getItem('sanmao_lang');
       if (saved === 'en' || saved === 'zh') return saved;
     } catch {
-      // Ignore storage restrictions
+      // Ignore storage errors
     }
     return 'zh';
   }
 
-  function renderQuotes() {
-    const stallList = STALL_QUOTES[state.lang];
-    const currentStall = stallList[state.stallQuoteIndex % stallList.length];
-    const authorEl = document.getElementById('stall-quote-author');
-    const bodyEl = document.getElementById('stall-quote-body');
-    if (authorEl && bodyEl) {
-      authorEl.textContent = currentStall.author;
-      bodyEl.textContent = currentStall.text;
-    }
+  function formatDate(isoString) {
+    if (!isoString) return '—';
+    const d = new Date(isoString);
+    if (Number.isNaN(d.getTime())) return '—';
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    return `${y}-${m}-${day}`;
+  }
 
+  function formatViews(views) {
+    const count = Number(views) || 0;
+    if (state.lang === 'zh') {
+      if (count >= 10000) return `${(count / 10000).toFixed(1)} 万次观看`;
+      return `${count.toLocaleString('zh-CN')} 次观看`;
+    }
+    if (count >= 1000) return `${(count / 1000).toFixed(1)}K views`;
+    return `${count.toLocaleString('en-US')} views`;
+  }
+
+  function formatSyncTime(isoString) {
+    if (!isoString) return '';
+    const d = new Date(isoString);
+    if (Number.isNaN(d.getTime())) return '';
+    const hh = String(d.getHours()).padStart(2, '0');
+    const mm = String(d.getMinutes()).padStart(2, '0');
+    return state.lang === 'zh'
+      ? `频道同步于 ${hh}:${mm}`
+      : `Synced at ${hh}:${mm}`;
+  }
+
+  function attachPosterFallback(img, video) {
+    const fallbacks = [
+      video?.thumbnails?.landscape,
+      video?.thumbnails?.fallback,
+      '/assets/hero-stall.webp',
+    ].filter(Boolean);
+    let step = 0;
+    img.onerror = () => {
+      if (step < fallbacks.length) {
+        img.src = fallbacks[step++];
+      } else {
+        img.onerror = null;
+      }
+    };
+  }
+
+  function getSelectedVideo() {
+    const videos = state.channelData?.videos || [];
+    if (!videos.length) return null;
+    return videos.find((v) => v.id === state.selectedVideoId) || videos[0];
+  }
+
+  function renderCatQuotes() {
     ['huizong', 'jiaojiao', 'yuanbao'].forEach((catId) => {
       const box = document.getElementById(`quote-box-${catId}`);
       if (!box) return;
       const lines = CAT_QUOTES[catId][state.lang];
       box.textContent = lines[state.catQuoteIndex[catId] % lines.length];
     });
+  }
+
+  function renderChannelTelemetry() {
+    const data = state.channelData;
+    if (!data) return;
+
+    const channel = data.channel || {};
+    const stats = data.stats || {};
+    const count = stats.videoCount || data.videos?.length || 0;
+
+    const channelEl = document.getElementById('telemetry-channel');
+    if (channelEl && channel.handle) {
+      channelEl.textContent = channel.handle;
+    }
+
+    const latestEl = document.getElementById('telemetry-latest');
+    if (latestEl) {
+      latestEl.textContent = formatDate(stats.latestPublishedAt);
+    }
+
+    const countEl = document.getElementById('telemetry-count');
+    if (countEl) {
+      countEl.textContent =
+        state.lang === 'zh' ? `${count} 集热映中` : `${count} Shorts Live`;
+    }
+
+    const libCount = document.getElementById('library-count-pill');
+    if (libCount) {
+      libCount.textContent = state.lang === 'zh' ? `${count} 集` : `${count}`;
+    }
+
+    const syncNote = document.getElementById('sync-status-note');
+    if (syncNote) {
+      syncNote.textContent = formatSyncTime(data.syncedAt);
+    }
+
+    if (channel.avatar) {
+      const ytAvatar = document.getElementById('youtube-card-avatar');
+      if (ytAvatar) {
+        ytAvatar.src = channel.avatar;
+        ytAvatar.onerror = () => {
+          ytAvatar.src = '/favicon.svg';
+        };
+      }
+    }
+
+    if (channel.name) {
+      const ytTitle = document.getElementById('youtube-card-title');
+      if (ytTitle) ytTitle.textContent = channel.name;
+    }
+    if (channel.handle) {
+      const ytHandle = document.getElementById('youtube-card-handle');
+      if (ytHandle) ytHandle.textContent = `YouTube · ${channel.handle}`;
+    }
+    if (channel.url) {
+      const heroChannelCta = document.getElementById('hero-channel-cta');
+      if (heroChannelCta) heroChannelCta.href = channel.url;
+      const followYtBtn = document.getElementById('follow-youtube-btn');
+      if (followYtBtn) followYtBtn.href = channel.url;
+      const allShortsLink = document.getElementById('all-shorts-channel-link');
+      if (allShortsLink) allShortsLink.href = `${channel.url.replace(/\/$/, '')}/shorts`;
+    }
+  }
+
+  function renderTheater(resetPlayer = false) {
+    const videos = state.channelData?.videos || [];
+    const video = getSelectedVideo();
+    if (!video) return;
+
+    const index = videos.findIndex((v) => v.id === video.id);
+    const epNumber = videos.length - index;
+
+    if (resetPlayer) {
+      state.isPlayingInline = false;
+    }
+
+    const playerBox = document.getElementById('theater-player-box');
+    if (playerBox && !state.isPlayingInline) {
+      playerBox.innerHTML = '';
+
+      const poster = document.createElement('img');
+      poster.id = 'theater-poster-img';
+      poster.alt = video.title;
+      poster.src = video.thumbnails?.vertical || video.thumbnails?.fallback || '/assets/hero-stall.webp';
+      attachPosterFallback(poster, video);
+      playerBox.appendChild(poster);
+
+      const formatPill = document.createElement('span');
+      formatPill.className = 'format-pill';
+      formatPill.textContent = video.isShort ? '9:16 Shorts' : 'YouTube';
+      playerBox.appendChild(formatPill);
+
+      const overlay = document.createElement('div');
+      overlay.className = 'player-overlay';
+
+      const playBtn = document.createElement('button');
+      playBtn.type = 'button';
+      playBtn.className = 'play-btn';
+      playBtn.id = 'theater-play-btn';
+      playBtn.setAttribute(
+        'aria-label',
+        state.lang === 'zh' ? `播放 ${video.title}` : `Play ${video.title}`
+      );
+      playBtn.innerHTML =
+        '<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg>';
+      playBtn.addEventListener('click', () => startInlinePlayback(video));
+
+      const playLabel = document.createElement('span');
+      playLabel.className = 'play-label';
+      playLabel.textContent = I18N[state.lang]['episodes.playInline'];
+
+      overlay.appendChild(playBtn);
+      overlay.appendChild(playLabel);
+      playerBox.appendChild(overlay);
+    }
+
+    const badgeEl = document.getElementById('theater-badge');
+    if (badgeEl) {
+      if (index === 0) {
+        badgeEl.textContent =
+          state.lang === 'zh'
+            ? `EP.${String(epNumber).padStart(2, '0')} · 最新上线`
+            : `EP.${String(epNumber).padStart(2, '0')} · LATEST`;
+      } else {
+        badgeEl.textContent = `EP.${String(epNumber).padStart(2, '0')}`;
+      }
+    }
+
+    const dateEl = document.getElementById('theater-date');
+    if (dateEl) dateEl.textContent = formatDate(video.publishedAt);
+
+    const viewsEl = document.getElementById('theater-views');
+    if (viewsEl) viewsEl.textContent = formatViews(video.views);
+
+    const titleEl = document.getElementById('theater-title');
+    if (titleEl) titleEl.textContent = video.title;
+
+    const summaryEl = document.getElementById('theater-summary');
+    if (summaryEl) {
+      summaryEl.textContent =
+        video.summary ||
+        (state.lang === 'zh'
+          ? '三猫鱼饼摊最新上线竖屏短剧，点击播放按钮即可页内试看，或前往 YouTube Shorts 完整观看。'
+          : "Fresh vertical cat comedy short from Three Rescue Cats — play inline or watch directly on YouTube Shorts.");
+    }
+
+    const tagsEl = document.getElementById('theater-tags');
+    if (tagsEl) {
+      tagsEl.innerHTML = '';
+      (video.hashtags || []).forEach((tag) => {
+        const span = document.createElement('span');
+        span.className = 'tag-pill';
+        span.textContent = tag;
+        tagsEl.appendChild(span);
+      });
+    }
+
+    const ytLink = document.getElementById('theater-youtube-cta');
+    if (ytLink) {
+      ytLink.href = video.url;
+    }
+  }
+
+  function startInlinePlayback(video) {
+    const playerBox = document.getElementById('theater-player-box');
+    if (!playerBox || !video) return;
+    state.isPlayingInline = true;
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube.com/embed/${encodeURIComponent(video.id)}?autoplay=1&rel=0`;
+    iframe.title = video.title;
+    iframe.allow =
+      'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.allowFullscreen = true;
+    playerBox.innerHTML = '';
+    playerBox.appendChild(iframe);
+  }
+
+  function renderShortsGrid() {
+    const grid = document.getElementById('shorts-grid');
+    if (!grid) return;
+
+    const videos = state.channelData?.videos || [];
+    const active = getSelectedVideo();
+    grid.innerHTML = '';
+
+    videos.forEach((video, idx) => {
+      const epNumber = videos.length - idx;
+      const isActive = active && active.id === video.id;
+
+      const card = document.createElement('button');
+      card.type = 'button';
+      card.className = `short-card${isActive ? ' is-active' : ''}`;
+      card.setAttribute('data-video-id', video.id);
+      card.setAttribute(
+        'aria-label',
+        `${video.title} (${formatDate(video.publishedAt)})`
+      );
+
+      const thumbWrap = document.createElement('div');
+      thumbWrap.className = 'short-thumb-wrap';
+
+      const img = document.createElement('img');
+      img.loading = idx < 5 ? 'eager' : 'lazy';
+      img.alt = video.title;
+      img.src = video.thumbnails?.vertical || video.thumbnails?.fallback || '/assets/hero-stall.webp';
+      attachPosterFallback(img, video);
+
+      const scrim = document.createElement('div');
+      scrim.className = 'short-thumb-scrim';
+
+      const topRow = document.createElement('div');
+      topRow.className = 'short-card-top';
+
+      const epTag = document.createElement('span');
+      epTag.className = 'short-ep-num';
+      epTag.textContent = `EP.${String(epNumber).padStart(2, '0')}`;
+      topRow.appendChild(epTag);
+
+      if (isActive) {
+        const playingTag = document.createElement('span');
+        playingTag.className = 'short-playing-tag';
+        playingTag.textContent = state.lang === 'zh' ? '当前选中' : 'SELECTED';
+        topRow.appendChild(playingTag);
+      }
+
+      const bottomBlock = document.createElement('div');
+      bottomBlock.className = 'short-card-bottom';
+
+      const title = document.createElement('p');
+      title.className = 'short-card-title';
+      title.textContent = video.title;
+
+      const meta = document.createElement('div');
+      meta.className = 'short-card-meta';
+
+      const dateSpan = document.createElement('span');
+      dateSpan.textContent = formatDate(video.publishedAt);
+      const viewsSpan = document.createElement('span');
+      viewsSpan.textContent = formatViews(video.views);
+
+      meta.appendChild(dateSpan);
+      meta.appendChild(viewsSpan);
+      bottomBlock.appendChild(title);
+      bottomBlock.appendChild(meta);
+
+      scrim.appendChild(topRow);
+      scrim.appendChild(bottomBlock);
+      thumbWrap.appendChild(img);
+      thumbWrap.appendChild(scrim);
+      card.appendChild(thumbWrap);
+
+      card.addEventListener('click', () => {
+        state.selectedVideoId = video.id;
+        renderTheater(true);
+        renderShortsGrid();
+        const theater = document.getElementById('featured-theater');
+        if (theater) {
+          theater.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      });
+
+      grid.appendChild(card);
+    });
+  }
+
+  async function fetchChannelData(forceRefresh = false) {
+    const refreshBtn = document.getElementById('refresh-channel-btn');
+    if (refreshBtn && forceRefresh) {
+      refreshBtn.classList.add('is-loading');
+      refreshBtn.disabled = true;
+    }
+
+    try {
+      const endpoint = forceRefresh ? '/api/channel?refresh=1' : '/api/channel';
+      const res = await fetch(endpoint, { headers: { Accept: 'application/json' } });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const payload = await res.json();
+      state.channelData = payload;
+
+      if (!state.selectedVideoId || forceRefresh) {
+        state.selectedVideoId = payload.videos?.[0]?.id || null;
+      }
+
+      renderChannelTelemetry();
+      renderTheater(true);
+      renderShortsGrid();
+
+      if (forceRefresh) {
+        const count = payload.videos?.length || 0;
+        showToast(
+          state.lang === 'zh'
+            ? `已同步频道最新数据，共 ${count} 集短剧！`
+            : `Channel synced — ${count} episodes loaded!`
+        );
+      }
+    } catch {
+      if (forceRefresh) {
+        showToast(
+          state.lang === 'zh'
+            ? '频道同步稍有延迟，请稍后再试。'
+            : 'Channel sync is temporarily busy, please try again shortly.'
+        );
+      }
+    } finally {
+      if (refreshBtn) {
+        refreshBtn.classList.remove('is-loading');
+        refreshBtn.disabled = false;
+      }
+    }
   }
 
   function applyLanguage(lang) {
@@ -368,12 +665,32 @@
       pill.classList.toggle('is-active', isMatch);
     });
 
-    renderQuotes();
+    renderCatQuotes();
+    if (state.channelData) {
+      renderChannelTelemetry();
+      renderTheater(false);
+      renderShortsGrid();
+    }
 
     try {
       localStorage.setItem('sanmao_lang', state.lang);
     } catch {
-      // Ignore storage restrictions
+      // Ignore storage errors
+    }
+  }
+
+  async function copyText(text) {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      const temp = document.createElement('textarea');
+      temp.value = text;
+      temp.style.position = 'fixed';
+      temp.style.opacity = '0';
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
     }
   }
 
@@ -390,6 +707,7 @@
 
   function init() {
     applyLanguage(detectInitialLang());
+    fetchChannelData(false);
 
     const langToggle = document.getElementById('lang-toggle');
     if (langToggle) {
@@ -398,15 +716,23 @@
       });
     }
 
-    const orderBtn = document.getElementById('order-skewer-btn');
-    if (orderBtn) {
-      orderBtn.addEventListener('click', () => {
-        state.stallQuoteIndex = (state.stallQuoteIndex + 1) % STALL_QUOTES[state.lang].length;
-        renderQuotes();
+    const refreshBtn = document.getElementById('refresh-channel-btn');
+    if (refreshBtn) {
+      refreshBtn.addEventListener('click', () => {
+        fetchChannelData(true);
+      });
+    }
+
+    const copyEpisodeBtn = document.getElementById('theater-copy-link-btn');
+    if (copyEpisodeBtn) {
+      copyEpisodeBtn.addEventListener('click', async () => {
+        const video = getSelectedVideo();
+        const url = video?.url || 'https://www.youtube.com/@ThreeRescueCats';
+        await copyText(url);
         showToast(
           state.lang === 'zh'
-            ? '滋滋～一串刚出锅的金黄鱼饼已递给你！'
-            : 'Sizzle~ A fresh golden fishcake skewer is served!'
+            ? '已复制本集 YouTube Shorts 链接！'
+            : 'Copied YouTube Shorts link!'
         );
       });
     }
@@ -417,52 +743,15 @@
         if (!catId || !CAT_QUOTES[catId]) return;
         state.catQuoteIndex[catId] =
           (state.catQuoteIndex[catId] + 1) % CAT_QUOTES[catId][state.lang].length;
-        renderQuotes();
+        renderCatQuotes();
       });
     });
-
-    const thumb = document.getElementById('short-thumbnail');
-    if (thumb) {
-      thumb.addEventListener('error', () => {
-        thumb.src = '/assets/hero-stall.webp';
-      });
-    }
-
-    const playBtn = document.getElementById('inline-play-btn');
-    const posterBox = document.getElementById('short-poster-box');
-    if (playBtn && posterBox) {
-      playBtn.addEventListener('click', () => {
-        const iframe = document.createElement('iframe');
-        iframe.src = 'https://www.youtube.com/embed/UVG4VyIR1Yo?autoplay=1&rel=0';
-        iframe.title =
-          state.lang === 'zh'
-            ? '猫咪剁鱼饼舞 — 三猫鱼饼摊'
-            : "Cat Fishcake Chop Dance — Sanmao's Fishcake Stall";
-        iframe.allow =
-          'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-        iframe.allowFullscreen = true;
-        posterBox.innerHTML = '';
-        posterBox.appendChild(iframe);
-      });
-    }
 
     document.querySelectorAll('[data-copy-handle]').forEach((btn) => {
       btn.addEventListener('click', async () => {
         const handle = btn.getAttribute('data-copy-handle') || '三猫鱼饼摊';
         const platform = btn.getAttribute('data-copy-platform');
-        try {
-          await navigator.clipboard.writeText(handle);
-        } catch {
-          const temp = document.createElement('textarea');
-          temp.value = handle;
-          temp.style.position = 'fixed';
-          temp.style.opacity = '0';
-          document.body.appendChild(temp);
-          temp.select();
-          document.execCommand('copy');
-          document.body.removeChild(temp);
-        }
-
+        await copyText(handle);
         if (state.lang === 'zh') {
           const appName = platform === 'douyin' ? '抖音' : '微信视频号';
           showToast(`已复制「${handle}」，快去${appName}搜索关注吧！`);

@@ -6,7 +6,7 @@
     <title>三猫鱼饼摊 | Sanmao's Fishcake Stall — 深夜治愈猫咪竖屏短剧</title>
     <meta
       name="description"
-      content="三猫鱼饼摊 / Sanmao's Fishcake Stall：江南老街最热闹的猫咪鱼饼小摊，爆笑与治愈并存的 AI 竖屏短剧。认识硬汉摊主灰总、穿明黄香蕉装的精算师二当家娇娇和首席试吃员圆宝，立即观看最新短片《猫咪剁鱼饼舞》。"
+      content="三猫鱼饼摊 / Sanmao's Fishcake Stall：江南老街最热闹的猫咪鱼饼小摊，爆笑与治愈并存的 AI 竖屏短剧。实时同步 YouTube @ThreeRescueCats 频道最新剧集。"
     />
     <meta property="og:title" content="三猫鱼饼摊 | Sanmao's Fishcake Stall" />
     <meta
@@ -18,17 +18,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/styles.css?v=20261227" />
+    <link rel="stylesheet" href="/styles.css?v=20270102" />
   </head>
   <body>
     <header class="site-header">
       <div class="container header-inner">
         <a href="#top" class="brand-link" id="brand-home-link">
           <span class="brand-mark" aria-hidden="true">
-            <img src="/favicon.svg" alt="" width="30" height="30" />
+            <img id="brand-avatar-img" src="/favicon.svg" alt="" width="38" height="38" />
           </span>
           <span class="brand-text">
             <span class="brand-name" data-i18n="brand.name">三猫鱼饼摊</span>
@@ -38,8 +38,8 @@
 
         <nav class="header-nav" aria-label="Primary Navigation">
           <a href="#top" data-i18n="nav.home">首页</a>
+          <a href="#episodes" data-i18n="nav.episodes">最新短剧</a>
           <a href="#cats" data-i18n="nav.cats">主角档案</a>
-          <a href="#episodes" data-i18n="nav.episodes">精选剧集</a>
           <a href="#follow" data-i18n="nav.follow">多平台关注</a>
         </nav>
 
@@ -57,56 +57,43 @@
     </header>
 
     <main id="top">
-      <!-- Hero Section -->
+      <!-- Editorial Cinema Hero -->
       <section class="hero" aria-labelledby="hero-heading">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <span class="hero-kicker" data-i18n="hero.kicker">江南老街 · 暖橙烟火气</span>
+        <div class="container">
+          <div class="hero-header">
+            <span class="hero-kicker" data-i18n="hero.kicker">江南老街 · 深夜治愈系竖屏短剧</span>
             <h1 class="hero-title" id="hero-heading" data-i18n="hero.title">三猫鱼饼摊</h1>
-            <p class="hero-subtitle-dual" data-i18n="hero.dualTitle">Sanmao's Fishcake Stall</p>
-            <p class="hero-tagline" data-i18n="hero.tagline">
-              江南老街最热闹的猫咪鱼饼小摊，爆笑与治愈并存的 AI 竖屏短剧。
+            <p class="hero-subtitle-dual" data-i18n="hero.dualTitle">
+              Sanmao's Fishcake Stall · Three Rescue Cats
             </p>
-
+            <p class="hero-tagline" data-i18n="hero.tagline">
+              深夜街头最热闹的猫咪鱼饼小摊，爆笑与治愈并存的 AI 竖屏短剧。三位真实救助猫咪领衔主演，每两日上新。
+            </p>
             <div class="hero-actions">
-              <a
-                href="https://youtube.com/shorts/UVG4VyIR1Yo"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-primary"
-                id="hero-watch-cta"
-              >
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <a href="#episodes" class="btn btn-primary" id="hero-watch-cta">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M8 5.14v14l11-7-11-7z" />
                 </svg>
-                <span data-i18n="hero.ctaWatch">立即看最新短片</span>
+                <span data-i18n="hero.ctaWatch">观看最新一集</span>
               </a>
-              <a href="#cats" class="btn btn-secondary" id="hero-cats-cta" data-i18n="hero.ctaCats">
-                认识三位猫掌柜
+              <a
+                href="https://www.youtube.com/@ThreeRescueCats"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+                id="hero-channel-cta"
+                data-i18n="hero.ctaChannel"
+              >
+                订阅 @ThreeRescueCats
               </a>
-            </div>
-
-            <div class="hero-meta-strip">
-              <div class="meta-item">
-                <span class="meta-value" data-i18n="hero.meta1Value">21:00 — 02:00</span>
-                <span class="meta-label" data-i18n="hero.meta1Label">深夜营业氛围</span>
-              </div>
-              <div class="meta-item">
-                <span class="meta-value" data-i18n="hero.meta2Value">3 位猫掌柜</span>
-                <span class="meta-label" data-i18n="hero.meta2Label">各有绝活的治愈天团</span>
-              </div>
-              <div class="meta-item">
-                <span class="meta-value" data-i18n="hero.meta3Value">每周三 / 五 / 日</span>
-                <span class="meta-label" data-i18n="hero.meta3Label">竖屏短剧准时开摊</span>
-              </div>
             </div>
           </div>
 
-          <div class="hero-stage">
-            <div class="hero-frame">
+          <div class="cinema-stage">
+            <div class="cinema-still">
               <img
                 src="/assets/hero-stall.webp"
-                alt="三猫鱼饼摊江南老街夜景合影：戴棕色牛仔帽穿深灰马甲的灰总、双金琥珀大眼穿明黄香蕉装的娇娇和戴白蕾丝绿领结的圆宝"
+                alt="三猫鱼饼摊江南老街夜景合影：戴棕色牛仔帽的灰总、穿明黄香蕉装的娇娇与戴白蕾丝绿领结的圆宝"
                 data-i18n-alt="hero.imgAlt"
                 width="1440"
                 height="900"
@@ -118,275 +105,276 @@
               </div>
             </div>
 
-            <div class="stall-order-bar" aria-live="polite">
-              <p class="stall-quote-text" id="stall-quote-display">
-                <span class="stall-quote-author" id="stall-quote-author">灰总：</span>
-                <span id="stall-quote-body">看啥看，鱼饼刚出锅还烫嘴——不过你要真累了，多送你一串也行。</span>
-              </p>
-              <button type="button" class="btn-skewer" id="order-skewer-btn" data-i18n="hero.orderBtn">
-                再来一串鱼饼
-              </button>
+            <div class="hero-telemetry">
+              <div class="telemetry-cell">
+                <span class="telemetry-label" data-i18n="telemetry.channelLabel">实时同步频道</span>
+                <span class="telemetry-value">
+                  <span class="live-dot" aria-hidden="true"></span>
+                  <span id="telemetry-channel">@ThreeRescueCats</span>
+                </span>
+              </div>
+              <div class="telemetry-cell">
+                <span class="telemetry-label" data-i18n="telemetry.latestLabel">最新剧集上线</span>
+                <span class="telemetry-value" id="telemetry-latest">—</span>
+              </div>
+              <div class="telemetry-cell">
+                <span class="telemetry-label" data-i18n="telemetry.countLabel">已上线竖屏短剧</span>
+                <span class="telemetry-value" id="telemetry-count">—</span>
+              </div>
+              <div class="telemetry-cell">
+                <span class="telemetry-label" data-i18n="telemetry.cadenceLabel">频道更新频率</span>
+                <span class="telemetry-value" data-i18n="telemetry.cadenceValue">每 2 天更新</span>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Three Cats Character Cards -->
+      <!-- Live Channel Episodes Theater & Library -->
+      <section class="section section-alt" id="episodes" aria-labelledby="episodes-heading">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <span class="section-eyebrow" data-i18n="episodes.eyebrow">LIVE CHANNEL FEED · 频道实时同步</span>
+              <h2 class="section-title" id="episodes-heading" data-i18n="episodes.title">最新上线短剧</h2>
+              <p class="section-desc" data-i18n="episodes.desc">
+                直连 YouTube @ThreeRescueCats 频道自动更新。新短片一经发布即自动置顶，点击下方任意海报即可切换页内播放。
+              </p>
+            </div>
+            <div class="section-head-actions">
+              <button type="button" class="btn-ghost" id="refresh-channel-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+                  <polyline points="21 3 21 9 15 9" />
+                </svg>
+                <span data-i18n="episodes.refreshBtn">刷新频道数据</span>
+              </button>
+              <a
+                href="https://www.youtube.com/@ThreeRescueCats/shorts"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-ghost"
+                id="all-shorts-channel-link"
+              >
+                <span data-i18n="episodes.channelLink">打开频道全部 Shorts</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Featured Active Episode Theater -->
+          <article class="theater-card" id="featured-theater">
+            <div class="theater-player" id="theater-player-box">
+              <img
+                id="theater-poster-img"
+                src="/assets/hero-stall.webp"
+                alt="当前选中短片海报"
+              />
+              <span class="format-pill" id="theater-format-pill">9:16 Shorts</span>
+              <div class="player-overlay" id="theater-overlay">
+                <button
+                  type="button"
+                  class="play-btn"
+                  id="theater-play-btn"
+                  aria-label="页内播放当前剧集 / Play episode inline"
+                >
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                </button>
+                <span class="play-label" data-i18n="episodes.playInline">点击页内播放</span>
+              </div>
+            </div>
+
+            <div class="theater-body">
+              <div class="theater-meta-row">
+                <span class="ep-badge-live" id="theater-badge">最新上线</span>
+                <span class="meta-sep">·</span>
+                <span id="theater-date">—</span>
+                <span class="meta-sep">·</span>
+                <span id="theater-views">—</span>
+              </div>
+
+              <h3 class="theater-title" id="theater-title">正在同步频道最新剧集…</h3>
+              <p class="theater-summary" id="theater-summary"></p>
+
+              <div class="theater-tags" id="theater-tags"></div>
+
+              <div class="theater-actions">
+                <a
+                  href="https://www.youtube.com/@ThreeRescueCats/shorts"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                  id="theater-youtube-cta"
+                >
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                  <span data-i18n="episodes.watchOnYoutube">前往 YouTube Shorts 观看</span>
+                </a>
+                <button type="button" class="btn btn-secondary" id="theater-copy-link-btn">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                  </svg>
+                  <span data-i18n="episodes.copyEpisodeLink">复制本集链接</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Full Channel Shorts Library Grid -->
+          <div class="library-head">
+            <h3 class="library-title">
+              <span data-i18n="episodes.libraryTitle">全部频道剧集</span>
+              <span class="library-count" id="library-count-pill">0</span>
+            </h3>
+            <span class="sync-note" id="sync-status-note"></span>
+          </div>
+
+          <div class="shorts-grid" id="shorts-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- Three Rescue Cats Character Dossiers -->
       <section class="section" id="cats" aria-labelledby="cats-heading">
         <div class="container">
-          <div class="section-header">
-            <span class="section-eyebrow" data-i18n="cats.eyebrow">MEET THE CREW · 主角档案卡</span>
-            <h2 class="section-title" id="cats-heading" data-i18n="cats.title">老街鱼饼摊的三位宝藏猫掌柜</h2>
-            <p class="section-desc" data-i18n="cats.desc">
-              一个负责扛住摊子摆老板架子、一个负责精打细算当门面、一个负责试吃干饭招福气——每晚都在青砖巷口闹出笑声，也端出一份热气腾腾的慰藉。
-            </p>
+          <div class="section-head">
+            <div class="section-head-copy">
+              <span class="section-eyebrow" data-i18n="cats.eyebrow">MEET THE CAST · 三猫主角档案</span>
+              <h2 class="section-title" id="cats-heading" data-i18n="cats.title">老街鱼饼摊的三位猫掌柜</h2>
+              <p class="section-desc" data-i18n="cats.desc">
+                由三只真实救助猫咪本色出演——硬汉老板灰总、精算师二当家娇娇与干饭王试吃员圆宝，每晚在暖橙灯笼下端出热乎鱼饼与笑声。
+              </p>
+            </div>
           </div>
 
           <div class="cats-grid">
-            <!-- Cat 1: Huizong -->
+            <!-- Huizong / Boss Grey -->
             <article class="cat-card" id="card-huizong">
               <div class="cat-portrait-wrap">
                 <img
                   class="cat-portrait"
                   src="/assets/cat-huizong.webp"
-                  alt="灰总：灰白双色长毛猫，头戴棕色皮质牛仔帽、身穿深灰无袖小马甲的硬汉摊主"
+                  alt="灰总 Boss Grey：灰白长毛猫，头戴棕色牛仔帽、身穿深灰小马甲，摊前摆着刚出锅的鱼饼"
                   data-i18n-alt="cats.huizong.imgAlt"
                   width="720"
                   height="828"
                 />
-                <span class="cat-role-tag" data-i18n="cats.huizong.role">硬汉摊主 · 老板担当</span>
               </div>
               <div class="cat-body">
+                <span class="cat-role" data-i18n="cats.huizong.role">硬汉摊主 · 老板担当</span>
                 <div class="cat-name-row">
                   <h3 class="cat-name" data-i18n="cats.huizong.name">灰总</h3>
-                  <span class="cat-en-sub" data-i18n="cats.huizong.sub">Huizong</span>
+                  <span class="cat-alt-name" data-i18n="cats.huizong.sub">Boss Grey</span>
                 </div>
                 <p class="cat-bio" data-i18n="cats.huizong.bio">
-                  戴着缝线棕色皮质牛仔帽、身穿深灰小马甲的灰白长毛大老板。平时爱摆硬汉臭脸、嘴硬心软，关键时刻总能挥锤稳住全场火候，是整个鱼饼摊最靠谱的主心骨。
+                  戴着棕色皮质牛仔帽、身穿深灰小马甲的灰白长毛大老板。平时板着脸一脸严肃，剁起鱼饼却节奏拉满，嘴硬心软是整个老街小摊的主心骨。
                 </p>
                 <div class="cat-traits">
                   <span class="trait-chip" data-i18n="cats.huizong.trait1">棕色牛仔帽</span>
                   <span class="trait-chip" data-i18n="cats.huizong.trait2">深灰小马甲</span>
                   <span class="trait-chip" data-i18n="cats.huizong.trait3">嘴硬心软老板</span>
                 </div>
-                <div class="cat-speech-box" id="quote-box-huizong" aria-live="polite">
-                  “别盯着我帽子看，今晚鱼饼外酥里嫩，吃完赶紧回去睡个好觉。”
+                <div class="cat-quote-footer">
+                  <p class="cat-quote-text" id="quote-box-huizong" aria-live="polite"></p>
+                  <button type="button" class="cat-quote-btn" data-cat-quote="huizong" id="btn-quote-huizong">
+                    <span data-i18n="cats.hearLine">换一句台词</span>
+                    <span aria-hidden="true">→</span>
+                  </button>
                 </div>
-                <button
-                  type="button"
-                  class="btn-cat-quote"
-                  data-cat-quote="huizong"
-                  id="btn-quote-huizong"
-                  data-i18n="cats.hearLine"
-                >
-                  听TA说一句
-                </button>
               </div>
             </article>
 
-            <!-- Cat 2: Jiaojiao (Center Star) -->
-            <article class="cat-card is-star" id="card-jiaojiao">
+            <!-- Jiaojiao / Jojo -->
+            <article class="cat-card" id="card-jiaojiao">
               <div class="cat-portrait-wrap">
                 <img
                   class="cat-portrait"
                   src="/assets/cat-jiaojiao.webp"
-                  alt="娇娇：雪白扁脸波斯长毛猫，拥有对称明亮双金琥珀大眼，穿明黄套头大香蕉装的精算师二当家"
+                  alt="娇娇 Jojo：双金琥珀大眼、穿明黄套头香蕉装的雪白波斯萌猫，身前放着复古木算盘"
                   data-i18n-alt="cats.jiaojiao.imgAlt"
                   width="720"
                   height="828"
                 />
-                <span class="cat-role-tag" data-i18n="cats.jiaojiao.role">精算师二当家 · 招牌萌猫</span>
               </div>
               <div class="cat-body">
+                <span class="cat-role" data-i18n="cats.jiaojiao.role">精算师二当家 · 招牌萌猫</span>
                 <div class="cat-name-row">
                   <h3 class="cat-name" data-i18n="cats.jiaojiao.name">娇娇</h3>
-                  <span class="cat-en-sub" data-i18n="cats.jiaojiao.sub">Jiaojiao</span>
+                  <span class="cat-alt-name" data-i18n="cats.jiaojiao.sub">Jojo</span>
                 </div>
                 <p class="cat-bio" data-i18n="cats.jiaojiao.bio">
-                  雪白扁脸波斯系小可爱，拥有一双明亮清澈的对称金琥珀色大眼睛，常年穿着明黄套头大香蕉装（头顶和胸口都带棕色香蕉蒂）。表面呆萌高冷，实际是把账本算得分毫不差的小摊精算师二当家。
+                  拥有清澈双金琥珀大眼、常年穿着明黄套头香蕉装的招牌萌猫。看似淡定乖巧，其实一手算盘分毫不差，总能在危机时刻掏出绝妙点子救场。
                 </p>
                 <div class="cat-traits">
                   <span class="trait-chip" data-i18n="cats.jiaojiao.trait1">双金琥珀大眼</span>
                   <span class="trait-chip" data-i18n="cats.jiaojiao.trait2">明黄套头香蕉装</span>
                   <span class="trait-chip" data-i18n="cats.jiaojiao.trait3">小摊精算师</span>
                 </div>
-                <div class="cat-speech-box" id="quote-box-jiaojiao" aria-live="polite">
-                  “先说好，按账本鱼饼 10 元一串不赊账——但看在你累了一天，笑一个算附赠喵～”
+                <div class="cat-quote-footer">
+                  <p class="cat-quote-text" id="quote-box-jiaojiao" aria-live="polite"></p>
+                  <button type="button" class="cat-quote-btn" data-cat-quote="jiaojiao" id="btn-quote-jiaojiao">
+                    <span data-i18n="cats.hearLine">换一句台词</span>
+                    <span aria-hidden="true">→</span>
+                  </button>
                 </div>
-                <button
-                  type="button"
-                  class="btn-cat-quote"
-                  data-cat-quote="jiaojiao"
-                  id="btn-quote-jiaojiao"
-                  data-i18n="cats.hearLine"
-                >
-                  听TA说一句
-                </button>
               </div>
             </article>
 
-            <!-- Cat 3: Yuanbao -->
+            <!-- Yuanbao / Bao -->
             <article class="cat-card" id="card-yuanbao">
               <div class="cat-portrait-wrap">
                 <img
                   class="cat-portrait"
                   src="/assets/cat-yuanbao.webp"
-                  alt="圆宝：胖乎乎白底三花扁脸长毛猫，脖戴白色蕾丝花边领和深绿色蝴蝶结的首席试吃员"
+                  alt="圆宝 Bao：胖乎乎白底三花猫，戴白蕾丝花边领与深绿蝴蝶结，守着满满一盘金黄鱼饼"
                   data-i18n-alt="cats.yuanbao.imgAlt"
                   width="720"
                   height="828"
                 />
-                <span class="cat-role-tag" data-i18n="cats.yuanbao.role">干饭王 · 首席试吃员</span>
               </div>
               <div class="cat-body">
+                <span class="cat-role" data-i18n="cats.yuanbao.role">干饭王 · 首席试吃员</span>
                 <div class="cat-name-row">
                   <h3 class="cat-name" data-i18n="cats.yuanbao.name">圆宝</h3>
-                  <span class="cat-en-sub" data-i18n="cats.yuanbao.sub">Yuanbao</span>
+                  <span class="cat-alt-name" data-i18n="cats.yuanbao.sub">Bao</span>
                 </div>
                 <p class="cat-bio" data-i18n="cats.yuanbao.bio">
-                  胖乎乎的白底三花扁脸长毛猫，脖戴标志性白色蕾丝花边领与深绿色蝴蝶结。自封小摊首席试吃员，颠勺偶尔翻车粘天花板，干饭永远冲在第一线，是全老街最讨喜的招财福将。
+                  戴着白色蕾丝花边领与深绿蝴蝶结的胖三花小可爱。新年减肥计划永远撑不过一盘热鱼饼，颠勺偶尔把鱼饼甩上天花板，却是全街最招财的开心果。
                 </p>
                 <div class="cat-traits">
                   <span class="trait-chip" data-i18n="cats.yuanbao.trait1">白蕾丝绿领结</span>
                   <span class="trait-chip" data-i18n="cats.yuanbao.trait2">头号干饭王</span>
-                  <span class="trait-chip" data-i18n="cats.yuanbao.trait3">老街招财福将</span>
+                  <span class="trait-chip" data-i18n="cats.yuanbao.trait3">喜剧气氛担当</span>
                 </div>
-                <div class="cat-speech-box" id="quote-box-yuanbao" aria-live="polite">
-                  “灰总让我先试一口热不热……嗯，酥脆度满分，再来两串才能下定论！”
-                </div>
-                <button
-                  type="button"
-                  class="btn-cat-quote"
-                  data-cat-quote="yuanbao"
-                  id="btn-quote-yuanbao"
-                  data-i18n="cats.hearLine"
-                >
-                  听TA说一句
-                </button>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Featured Episodes & Schedule -->
-      <section class="section episodes-section" id="episodes" aria-labelledby="episodes-heading">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-eyebrow" data-i18n="episodes.eyebrow">FEATURED SHORTS · 精选剧集入口</span>
-            <h2 class="section-title" id="episodes-heading" data-i18n="episodes.title">最新热映短片与开摊排期</h2>
-            <p class="section-desc" data-i18n="episodes.desc">
-              一分钟刷完一顿暖胃又上头的老街小剧场，随时点开最新上线短片，提前锁定下一集看点。
-            </p>
-          </div>
-
-          <div class="episodes-layout">
-            <!-- Latest Featured Short -->
-            <article class="featured-episode" id="featured-episode-card">
-              <div class="short-poster" id="short-poster-box">
-                <img
-                  id="short-thumbnail"
-                  src="https://i.ytimg.com/vi/UVG4VyIR1Yo/hqdefault.jpg"
-                  alt="《猫咪剁鱼饼舞 / Cat Fishcake Chop Dance》竖屏短片封面"
-                  data-i18n-alt="episodes.featured.imgAlt"
-                />
-                <span class="short-format-tag" data-i18n="episodes.featured.format">9:16 竖屏短剧</span>
-                <div class="poster-overlay" id="poster-overlay">
-                  <button
-                    type="button"
-                    class="play-circle-btn"
-                    id="inline-play-btn"
-                    aria-label="在页面内播放《猫咪剁鱼饼舞》 / Play Cat Fishcake Chop Dance inline"
-                  >
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M8 5.14v14l11-7-11-7z" />
-                    </svg>
+                <div class="cat-quote-footer">
+                  <p class="cat-quote-text" id="quote-box-yuanbao" aria-live="polite"></p>
+                  <button type="button" class="cat-quote-btn" data-cat-quote="yuanbao" id="btn-quote-yuanbao">
+                    <span data-i18n="cats.hearLine">换一句台词</span>
+                    <span aria-hidden="true">→</span>
                   </button>
-                  <span class="play-hint" data-i18n="episodes.featured.playHint">点击页内试看</span>
-                </div>
-              </div>
-
-              <div class="episode-info">
-                <span class="episode-ep-label" data-i18n="episodes.featured.badge">EP.01 · 最新上线</span>
-                <h3 class="episode-title" data-i18n="episodes.featured.title">《猫咪剁鱼饼舞》</h3>
-                <p class="episode-summary" data-i18n="episodes.featured.summary">
-                  老街巷口灯笼亮起，案板砰砰冒热气！硬汉灰总挥锤剁出魔性鼓点，圆宝一秒装乖晃爪子，穿明黄香蕉装的娇娇淡定监工，三只猫带来全网最上头又治愈的剁鱼饼舞。
-                </p>
-                <div class="episode-highlights">
-                  <span class="ep-tag" data-i18n="episodes.featured.tag1">#爆笑踩点</span>
-                  <span class="ep-tag" data-i18n="episodes.featured.tag2">#香蕉装娇娇</span>
-                  <span class="ep-tag" data-i18n="episodes.featured.tag3">#灰总圆宝反差萌</span>
-                </div>
-                <div class="episode-cta-row">
-                  <a
-                    href="https://youtube.com/shorts/UVG4VyIR1Yo"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-primary"
-                    id="episode-youtube-link"
-                  >
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M8 5.14v14l11-7-11-7z" />
-                    </svg>
-                    <span data-i18n="episodes.featured.watchBtn">前往 YouTube Shorts 观看</span>
-                  </a>
                 </div>
               </div>
             </article>
-
-            <!-- Upcoming Release Schedule -->
-            <div class="schedule-panel" aria-label="Upcoming Episodes Schedule">
-              <h3 class="schedule-heading">
-                <span data-i18n="episodes.scheduleTitle">剧集排期预告</span>
-                <span class="schedule-cadence" data-i18n="episodes.cadence">周三 · 周五 · 周日 21:00</span>
-              </h3>
-
-              <article class="schedule-card">
-                <div class="schedule-card-top">
-                  <span class="schedule-ep-num">EP.02</span>
-                  <span class="schedule-slot" data-i18n="episodes.ep2.slot">下周三 21:00 上线</span>
-                </div>
-                <h4 class="schedule-card-title" data-i18n="episodes.ep2.title">《胖猫颠勺粘天花板》</h4>
-                <p class="schedule-card-desc" data-i18n="episodes.ep2.desc">
-                  圆宝自信大展颠勺绝技，一甩锅鱼饼竟“啪”地粘上了天花板！三只猫仰头石化，最后鱼饼居然精准落在了灰总牛仔帽上？
-                </p>
-              </article>
-
-              <article class="schedule-card">
-                <div class="schedule-card-top">
-                  <span class="schedule-ep-num">EP.03</span>
-                  <span class="schedule-slot" data-i18n="episodes.ep3.slot">下周五 21:00 上线</span>
-                </div>
-                <h4 class="schedule-card-title" data-i18n="episodes.ep3.title">《娇娇的账本大危机》</h4>
-                <p class="schedule-card-desc" data-i18n="episodes.ep3.desc">
-                  小摊突然爆单！精算师娇娇把算盘拨出火星，灰总硬撑出餐火候，圆宝一边擦汗一边忍不住“例行试吃”差点把账弄花。
-                </p>
-              </article>
-
-              <article class="schedule-card">
-                <div class="schedule-card-top">
-                  <span class="schedule-ep-num">EP.04</span>
-                  <span class="schedule-slot" data-i18n="episodes.ep4.slot">下周日 21:00 上线</span>
-                </div>
-                <h4 class="schedule-card-title" data-i18n="episodes.ep4.title">《老街深夜最后一锅鱼饼》</h4>
-                <p class="schedule-card-desc" data-i18n="episodes.ep4.desc">
-                  微雨深夜，收摊前迎来一位淋湿的加班人。灰总重燃铁板，娇娇悄悄抹掉零头，圆宝推过自己藏着的最后一串金黄鱼饼。
-                </p>
-              </article>
-            </div>
           </div>
         </div>
       </section>
 
       <!-- Multi-Platform Follow Section -->
-      <section class="section" id="follow" aria-labelledby="follow-heading">
+      <section class="section section-alt" id="follow" aria-labelledby="follow-heading">
         <div class="container">
-          <div class="section-header">
-            <span class="section-eyebrow" data-i18n="follow.eyebrow">FOLLOW THE STALL · 多平台关注入口</span>
-            <h2 class="section-title" id="follow-heading" data-i18n="follow.title">来这些平台蹲守三猫开摊</h2>
-            <p class="section-desc" data-i18n="follow.desc">
-              抖音、微信视频号与 YouTube Shorts 同步更新，不错过每一集爆笑日常、花絮彩蛋和深夜治愈瞬间。
-            </p>
+          <div class="section-head">
+            <div class="section-head-copy">
+              <span class="section-eyebrow" data-i18n="follow.eyebrow">FOLLOW THE STALL · 多平台关注入口</span>
+              <h2 class="section-title" id="follow-heading" data-i18n="follow.title">来这些平台蹲守三猫开摊</h2>
+              <p class="section-desc" data-i18n="follow.desc">
+                YouTube Shorts、抖音与微信视频号多平台同步更新，订阅关注不错过每一集老街爆笑与治愈瞬间。
+              </p>
+            </div>
           </div>
 
           <div class="platforms-grid">
@@ -394,27 +382,25 @@
             <article class="platform-card" id="platform-youtube">
               <div class="platform-top">
                 <div class="platform-icon is-youtube" aria-hidden="true">
-                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.75 12 4.75 12 4.75s-5.93 0-7.64.49a2.75 2.75 0 0 0-1.94 1.95C1.93 8.9 1.93 12 1.93 12s0 3.1.49 4.81a2.75 2.75 0 0 0 1.94 1.95c1.71.49 7.64.49 7.64.49s5.93 0 7.64-.49a2.75 2.75 0 0 0 1.94-1.95c.49-1.71.49-4.81.49-4.81s0-3.1-.49-4.81zM10 15.1V8.9l5.2 3.1-5.2 3.1z"/>
-                  </svg>
+                  <img id="youtube-card-avatar" src="/favicon.svg" alt="" width="48" height="48" />
                 </div>
                 <div>
-                  <h3 class="platform-title" data-i18n="follow.youtube.title">YouTube Shorts</h3>
-                  <span class="platform-handle" data-i18n="follow.youtube.handle">双语字幕 · 全球同步首播</span>
+                  <h3 class="platform-title" id="youtube-card-title">Three Rescue Cats</h3>
+                  <span class="platform-handle" id="youtube-card-handle">YouTube · @ThreeRescueCats</span>
                 </div>
               </div>
-              <p class="platform-desc" data-i18n="follow.youtube.desc">
-                高清竖屏直达最新剧集《猫咪剁鱼饼舞》，支持中英双语观剧与海外粉丝弹幕互动，点击即可立刻订阅追更。
+              <p class="platform-desc" id="youtube-card-desc" data-i18n="follow.youtube.desc">
+                官方主频道，每 2 天更新高清 9:16 竖屏猫咪短剧，片尾还会附上三只真实救助猫咪的生活花絮照。
               </p>
               <a
-                href="https://youtube.com/shorts/UVG4VyIR1Yo"
+                href="https://www.youtube.com/@ThreeRescueCats"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="platform-action is-primary"
+                class="btn btn-primary platform-action"
                 id="follow-youtube-btn"
               >
-                <span data-i18n="follow.youtube.cta">直达 YouTube Shorts</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <span data-i18n="follow.youtube.cta">直达 YouTube 频道</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M7 17L17 7M7 7h10v10" />
                 </svg>
               </a>
@@ -425,7 +411,7 @@
               <div class="platform-top">
                 <div class="platform-icon is-douyin" aria-hidden="true">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.59 2.59 0 0 1-2.59-2.59 2.59 2.59 0 0 1 2.59-2.59c.27 0 .54.04.79.13V9.68a5.68 5.68 0 0 0-.79-.05 5.69 5.69 0 0 0-5.68 5.68A5.69 5.69 0 0 0 9.86 21a5.69 5.69 0 0 0 5.68-5.69V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3a4.28 4.28 0 0 1-3.24-1.48z"/>
+                    <path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.59 2.59 0 0 1-2.59-2.59 2.59 2.59 0 0 1 2.59-2.59c.27 0 .54.04.79.13V9.68a5.68 5.68 0 0 0-.79-.05 5.69 5.69 0 0 0-5.68 5.68A5.69 5.69 0 0 0 9.86 21a5.69 5.69 0 0 0 5.68-5.69V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3a4.28 4.28 0 0 1-3.24-1.48z" />
                   </svg>
                 </div>
                 <div>
@@ -438,12 +424,12 @@
               </p>
               <button
                 type="button"
-                class="platform-action is-copy"
+                class="btn btn-secondary platform-action"
                 data-copy-handle="三猫鱼饼摊"
                 data-copy-platform="douyin"
                 id="follow-douyin-btn"
               >
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
                 </svg>
@@ -455,7 +441,7 @@
             <article class="platform-card" id="platform-wechat">
               <div class="platform-top">
                 <div class="platform-icon is-wechat" aria-hidden="true">
-                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M12 3c4.97 0 9 3.58 9 8 0 2.13-.93 4.06-2.46 5.5l.66 3.5-3.36-1.48A9.8 9.8 0 0 1 12 19c-4.97 0-9-3.58-9-8s4.03-8 9-8z" />
                     <polygon points="10 8.5 16 11.2 10 14 10 8.5" fill="currentColor" stroke="none" />
                   </svg>
@@ -470,12 +456,12 @@
               </p>
               <button
                 type="button"
-                class="platform-action is-copy"
+                class="btn btn-secondary platform-action"
                 data-copy-handle="三猫鱼饼摊"
                 data-copy-platform="wechat"
                 id="follow-wechat-btn"
               >
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
                 </svg>
@@ -489,7 +475,7 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <div class="footer-brand">
+        <div>
           <p class="footer-title" data-i18n="footer.title">三猫鱼饼摊 · Sanmao's Fishcake Stall</p>
           <p class="footer-note" data-i18n="footer.note">
             今晚也在老街巷口亮着暖橙色的小灯，等你来吃一口热乎鱼饼、看一集治愈小猫短剧。
@@ -499,17 +485,17 @@
         <div class="footer-meta">
           <div class="footer-links">
             <a href="#top" data-i18n="nav.home">首页</a>
+            <a href="#episodes" data-i18n="nav.episodes">最新短剧</a>
             <a href="#cats" data-i18n="nav.cats">主角档案</a>
-            <a href="#episodes" data-i18n="nav.episodes">精选剧集</a>
             <a href="#follow" data-i18n="nav.follow">多平台关注</a>
           </div>
-          <span>© 2026 三猫鱼饼摊 · Sanmao's Fishcake Stall</span>
+          <span>© 2027 三猫鱼饼摊 · Sanmao's Fishcake Stall</span>
         </div>
       </div>
     </footer>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="/app.js?v=20261227" defer></script>
+    <script src="/app.js?v=20270102" defer></script>
   </body>
 </html>
